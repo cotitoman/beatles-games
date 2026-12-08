@@ -11,5 +11,8 @@ export const MODES = {
   buff:    { id: 'buff',    name: 'Beatles Buff', clip: 0.2, points: 100, tiers: ['dificil', 'buff'],  era: 'late',        blurb: 'Rarezas y joyas escondidas. 0,2 segundos.' },
 };
 
+// Contrarreloj: tiempo total a elegir (segundos)
+export const TIME_ATTACK_DURATIONS = [60, 120, 180];
+
 export const MAX_ATTEMPTS = 3;
 export const REVEAL_SECONDS = 5;

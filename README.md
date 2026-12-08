@@ -16,6 +16,12 @@ Página de minijuegos de los Beatles, hecha con HTML/CSS/JS (sin build) + **Supa
 - Al acertar (o rendirse) aparece la portada del álbum/single y la canción sigue sonando 5 segundos.
 - Los puntos los calcula el servidor (`record_win`), no el navegador.
 
+### Contrarreloj
+- Eliges dificultad (Fácil, Medio, Difícil, Beatles Buff) y tiempo total (1, 2 o 3 minutos).
+- Adivinas todas las canciones que puedas: fallos ilimitados, `Esc` para pasar, `Espacio` para repetir el fragmento.
+- Cada acierto suma los puntos de su dificultad al total de la cuenta y al ranking "Contrarreloj".
+- El servidor valida el tiempo de la partida (`start_timeattack` / `timeattack_hit`) y guarda las mejores partidas.
+
 ## Estructura
 
 ```

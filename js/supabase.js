@@ -57,10 +57,37 @@ export async function recordWin(mode, songId) {
   return data;
 }
 
+export async function startTimeAttack(mode, duration) {
+  const { data, error } = await sb.rpc('start_timeattack', { p_mode: mode, p_duration: duration });
+  if (error) throw error;
+  return data;
+}
+
+export async function timeAttackHit(runId, songId) {
+  const { data, error } = await sb.rpc('timeattack_hit', { p_run_id: runId, p_song_id: songId });
+  if (error) throw error;
+  return data;
+}
+
+export async function getTimeAttackRuns({ mode = null, duration = null, limit = 50 } = {}) {
+  let q = sb
+    .from('timeattack_runs')
+    .select('id, mode, duration_s, hits, points, started_at, profiles(username, avatar_url)')
+    .gt('points', 0)
+    .order('points', { ascending: false })
+    .order('started_at', { ascending: true })
+    .limit(limit);
+  if (mode) q = q.eq('mode', mode);
+  if (duration) q = q.eq('duration_s', duration);
+  const { data, error } = await q;
+  if (error) throw error;
+  return data;
+}
+
 export async function getLeaderboard(column = 'points_total', limit = 50) {
   const { data, error } = await sb
     .from('profiles')
-    .select('id, username, avatar_url, favorite_album, points_total, points_facil, points_medio, points_dificil, points_buff, wins')
+    .select('id, username, avatar_url, favorite_album, points_total, points_facil, points_medio, points_dificil, points_buff, points_contrarreloj, best_contrarreloj, wins')
     .gt(column, 0)
     .order(column, { ascending: false })
     .order('created_at', { ascending: true })

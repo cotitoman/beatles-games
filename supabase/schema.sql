@@ -94,3 +94,39 @@ create policy "Actualizar avatar propio" on storage.objects for update to authen
   using (bucket_id = 'avatars' and (storage.foldername(name))[1] = (select auth.uid())::text);
 create policy "Borrar avatar propio" on storage.objects for delete to authenticated
   using (bucket_id = 'avatars' and (storage.foldername(name))[1] = (select auth.uid())::text);
+
+
+-- ============ Contrarreloj (migración "contrarreloj") ============
+alter table public.profiles
+  add column points_contrarreloj integer not null default 0,
+  add column best_contrarreloj integer not null default 0;
+create index profiles_points_contrarreloj_idx on public.profiles (points_contrarreloj desc);
+
+create or replace function public.mode_points(p_mode text)
+returns integer language sql immutable set search_path = '' as $$
+  select case p_mode when 'facil' then 10 when 'medio' then 25 when 'dificil' then 50 when 'buff' then 100 else null end;
+$$;
+
+create table public.timeattack_runs (
+  id bigint generated always as identity primary key,
+  user_id uuid not null references public.profiles(id) on delete cascade,
+  mode text not null check (mode in ('facil','medio','dificil','buff')),
+  duration_s integer not null check (duration_s in (60, 120, 180)),
+  hits integer not null default 0,
+  points integer not null default 0,
+  songs bigint[] not null default '{}',
+  started_at timestamptz not null default now(),
+  last_hit_at timestamptz
+);
+create index timeattack_runs_points_idx on public.timeattack_runs (points desc) where points > 0;
+create index timeattack_runs_user_idx on public.timeattack_runs (user_id, started_at desc);
+alter table public.timeattack_runs enable row level security;
+create policy "Partidas contrarreloj visibles" on public.timeattack_runs for select to anon, authenticated using (true);
+revoke insert, update, delete on public.timeattack_runs from anon, authenticated;
+revoke select on public.timeattack_runs from anon, authenticated;
+grant select (id, user_id, mode, duration_s, hits, points, started_at) on public.timeattack_runs to anon, authenticated;
+
+-- start_timeattack(mode, duration): crea la partida (máx. 1 cada 5 s)
+-- timeattack_hit(run_id, song_id): suma un acierto si no se acabó el tiempo (+10 s de margen),
+--   con ≥1 s entre aciertos y sin repetir canción; actualiza los puntos del perfil.
+-- (cuerpo completo en el historial de migraciones de Supabase)

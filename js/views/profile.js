@@ -8,6 +8,8 @@ function statsBlock(p) {
   return `<div class="stat-grid">
     <div class="stat stat-total"><span>Total</span><strong>${p.points_total}</strong></div>
     ${Object.values(MODES).map((m) => `<div class="stat stat-${m.id}"><span>${m.name}</span><strong>${p['points_' + m.id]}</strong></div>`).join('')}
+    <div class="stat stat-ta"><span>Contrarreloj</span><strong>${p.points_contrarreloj ?? 0}</strong></div>
+    <div class="stat stat-ta"><span>Mejor partida ⏱</span><strong>${p.best_contrarreloj ?? 0}</strong></div>
     <div class="stat"><span>Aciertos</span><strong>${p.wins}</strong></div>
   </div>`;
 }

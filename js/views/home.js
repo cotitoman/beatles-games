@@ -59,6 +59,14 @@ export async function renderHome(app) {
             <div class="mode-pills">${Object.values(MODES).map((m) => `<span class="pill pill-${m.id}">${m.name} · ${m.points} pts</span>`).join('')}</div>
           </div>
         </a>
+        <a class="game-card game-live era-late" href="#/jugar/contrarreloj">
+          <div class="game-icon game-clock" aria-hidden="true">⏱</div>
+          <div>
+            <h3>Contrarreloj</h3>
+            <p>Elige dificultad y tiempo total. ¿Cuántas canciones puedes adivinar antes de que se acabe el reloj?</p>
+            <div class="mode-pills"><span class="pill">1 min</span><span class="pill">2 min</span><span class="pill">3 min</span></div>
+          </div>
+        </a>
         <div class="game-card game-soon era-cavern">
           <div class="game-icon" aria-hidden="true">${motif('guitar')}</div>
           <div><h3>Próximamente</h3><p>Nuevos modos en camino: letras, portadas, trivia… "It's getting better all the time".</p></div>

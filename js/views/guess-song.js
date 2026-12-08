@@ -32,6 +32,11 @@ export async function renderGamePicker(app) {
             <span class="mode-points">+${m.points} pts por acierto</span>
           </a>`).join('')}
       </div>
+      <a class="ta-banner" href="#/jugar/contrarreloj">
+        <span class="ta-banner-clock" aria-hidden="true">⏱</span>
+        <span><strong>Contrarreloj</strong> — elige dificultad y tiempo total (1, 2 o 3 min) y adivina todas las canciones que puedas.</span>
+        <span class="btn small">Jugar →</span>
+      </a>
       ${state.session ? '' : '<p class="notice">Puedes jugar sin cuenta, pero para sumar puntos y aparecer en el ranking tienes que <strong>entrar</strong>.</p>'}
     </section>`;
 }
