@@ -1,0 +1,91 @@
+import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/+esm';
+import { SUPABASE_URL, SUPABASE_KEY } from './config.js';
+
+export const sb = createClient(SUPABASE_URL, SUPABASE_KEY);
+
+const listeners = new Set();
+export const state = { session: null, profile: null };
+
+export function onAuthChange(fn) {
+  listeners.add(fn);
+  return () => listeners.delete(fn);
+}
+
+async function loadProfile() {
+  if (!state.session) { state.profile = null; return; }
+  const { data } = await sb.from('profiles').select('*').eq('id', state.session.user.id).maybeSingle();
+  state.profile = data;
+}
+
+export async function refreshProfile() {
+  await loadProfile();
+  listeners.forEach((fn) => fn(state));
+}
+
+export async function initAuth() {
+  const { data } = await sb.auth.getSession();
+  state.session = data.session;
+  await loadProfile();
+  sb.auth.onAuthStateChange(async (_event, session) => {
+    const changed = (session?.user?.id || null) !== (state.session?.user?.id || null);
+    state.session = session;
+    if (changed) await refreshProfile();
+  });
+}
+
+export async function signUp(email, password, username) {
+  const { data, error } = await sb.auth.signUp({
+    email, password,
+    options: { data: { username }, emailRedirectTo: location.origin + location.pathname },
+  });
+  if (error) throw error;
+  return data;
+}
+
+export async function signIn(email, password) {
+  const { error } = await sb.auth.signInWithPassword({ email, password });
+  if (error) throw error;
+}
+
+export async function signOut() {
+  await sb.auth.signOut();
+}
+
+export async function recordWin(mode, songId) {
+  const { data, error } = await sb.rpc('record_win', { p_mode: mode, p_song_id: songId });
+  if (error) throw error;
+  return data;
+}
+
+export async function getLeaderboard(column = 'points_total', limit = 50) {
+  const { data, error } = await sb
+    .from('profiles')
+    .select('id, username, avatar_url, favorite_album, points_total, points_facil, points_medio, points_dificil, points_buff, wins')
+    .gt(column, 0)
+    .order(column, { ascending: false })
+    .order('created_at', { ascending: true })
+    .limit(limit);
+  if (error) throw error;
+  return data;
+}
+
+export async function getProfileByName(username) {
+  const { data, error } = await sb.from('profiles').select('*').ilike('username', username).maybeSingle();
+  if (error) throw error;
+  return data;
+}
+
+export async function updateProfile(patch) {
+  const { error } = await sb.from('profiles').update(patch).eq('id', state.session.user.id);
+  if (error) throw error;
+  await refreshProfile();
+}
+
+export async function uploadAvatar(file) {
+  const ext = (file.name.split('.').pop() || 'png').toLowerCase();
+  const path = `${state.session.user.id}/avatar-${Date.now()}.${ext}`;
+  const { error } = await sb.storage.from('avatars').upload(path, file, { upsert: true, contentType: file.type });
+  if (error) throw error;
+  const { data } = sb.storage.from('avatars').getPublicUrl(path);
+  return data.publicUrl;
+}

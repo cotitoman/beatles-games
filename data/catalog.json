@@ -1,0 +1,2031 @@
+{
+ "albums": [
+  {
+   "id": "please-please-me",
+   "itunes": 1441164816,
+   "year": 1963,
+   "era": "cavern",
+   "title": "Please Please Me",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9c/ff/b5/9cffb5a6-a37f-c84a-7240-0333a071bc92/00602567725275.rgb.jpg/600x600bb.jpg",
+   "trackCount": 16
+  },
+  {
+   "id": "with-the-beatles",
+   "itunes": 1441164362,
+   "year": 1963,
+   "era": "beatlemania",
+   "title": "With The Beatles",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/03/02/d2/0302d204-77c1-0c87-e03a-698bd31cf038/00602567725619.rgb.jpg/600x600bb.jpg",
+   "trackCount": 16
+  },
+  {
+   "id": "a-hard-days-night",
+   "itunes": 1441164416,
+   "year": 1964,
+   "era": "beatlemania",
+   "title": "A Hard Day's Night",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/db/a2/7a/dba27a46-3685-508d-d32e-a0e73cc82251/00602567713296.rgb.jpg/600x600bb.jpg",
+   "trackCount": 15
+  },
+  {
+   "id": "beatles-for-sale",
+   "itunes": 1441165005,
+   "year": 1964,
+   "era": "beatlemania",
+   "title": "Beatles For Sale",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/79/2c/10/792c1019-387f-e819-ac8f-bc989f20a970/00602567725190.rgb.jpg/600x600bb.jpg",
+   "trackCount": 16
+  },
+  {
+   "id": "help",
+   "itunes": 1441164524,
+   "year": 1965,
+   "era": "beatlemania",
+   "title": "Help!",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1a/19/db/1a19db26-17ad-b986-11a9-f72ac7a6194b/18UMGIM31214.rgb.jpg/600x600bb.jpg",
+   "trackCount": 16
+  },
+  {
+   "id": "rubber-soul",
+   "itunes": 1441164359,
+   "year": 1965,
+   "era": "studio",
+   "title": "Rubber Soul",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/af/20/aa/af20aa89-4002-11fb-25d8-ff544af67eb4/00602567725404.rgb.jpg/600x600bb.jpg",
+   "trackCount": 16
+  },
+  {
+   "id": "revolver",
+   "itunes": 1441164670,
+   "year": 1966,
+   "era": "studio",
+   "title": "Revolver",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/58/4a/10/584a1058-de0a-6a6b-d0bd-da09a028b8bc/00602567705499.rgb.jpg/600x600bb.jpg",
+   "trackCount": 16
+  },
+  {
+   "id": "sgt-pepper",
+   "itunes": 1441164604,
+   "year": 1967,
+   "era": "psychedelic",
+   "title": "Sgt. Pepper's Lonely Hearts Club Band",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6f/79/8d/6f798d84-7475-8525-fc91-f7b51b2b5a9b/00602567725428.rgb.jpg/600x600bb.jpg",
+   "trackCount": 15
+  },
+  {
+   "id": "magical-mystery-tour",
+   "itunes": 1441163490,
+   "year": 1967,
+   "era": "psychedelic",
+   "title": "Magical Mystery Tour",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/43/0e/37/430e3790-75d5-c96a-1380-f9d9803aa700/18UMGIM31245.rgb.jpg/600x600bb.jpg",
+   "trackCount": 13
+  },
+  {
+   "id": "white-album",
+   "itunes": 1441133180,
+   "year": 1968,
+   "era": "late",
+   "title": "The Beatles (White Album)",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fa/5b/89/fa5b898d-bad6-e053-4195-260e5c74f2bb/00602567725466.rgb.jpg/600x600bb.jpg",
+   "trackCount": 32
+  },
+  {
+   "id": "yellow-submarine",
+   "itunes": 1441164525,
+   "year": 1969,
+   "era": "psychedelic",
+   "title": "Yellow Submarine",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b1/94/f3/b194f3c3-3bcf-62f6-a795-093a3d3c0407/00602567725640.rgb.jpg/600x600bb.jpg",
+   "trackCount": 15
+  },
+  {
+   "id": "abbey-road",
+   "itunes": 1441164426,
+   "year": 1969,
+   "era": "late",
+   "title": "Abbey Road",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/df/db/61/dfdb615d-47f8-06e9-9533-b96daccc029f/18UMGIM31076.rgb.jpg/600x600bb.jpg",
+   "trackCount": 19
+  },
+  {
+   "id": "let-it-be",
+   "itunes": 1441164495,
+   "year": 1970,
+   "era": "late",
+   "title": "Let It Be",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ae/98/4c/ae984c7a-cd06-a7cd-e8bf-32cb15ba698d/00602567705475.rgb.jpg/600x600bb.jpg",
+   "trackCount": 14
+  },
+  {
+   "id": "past-masters",
+   "itunes": 1441133181,
+   "year": 1988,
+   "era": "singles",
+   "title": "Past Masters (Singles)",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/01/69/02/01690216-48fc-1c54-b1de-48170d16b1c3/00602567725268.rgb.jpg/600x600bb.jpg",
+   "trackCount": 34
+  }
+ ],
+ "songs": [
+  {
+   "id": 1441164819,
+   "title": "I Saw Her Standing There",
+   "album": "please-please-me",
+   "track": 1,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/ca/ee/2bcaeeb4-6172-57e2-ffb8-cb1932a1ece3/mzaf_13691895688485550309.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164820,
+   "title": "Misery",
+   "album": "please-please-me",
+   "track": 2,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/0c/68/a60c681f-758f-98ce-40c9-044a45c50eec/mzaf_17586163116031612635.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165121,
+   "title": "Anna (Go to Him)",
+   "album": "please-please-me",
+   "track": 3,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/34/6b/89346b78-0698-fde0-2ea8-0801234aa573/mzaf_18210789683138312651.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165122,
+   "title": "Chains",
+   "album": "please-please-me",
+   "track": 4,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/24/9c/58249c2c-01e6-18bb-6746-c85e225f37eb/mzaf_16951111027880466611.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165124,
+   "title": "Boys",
+   "album": "please-please-me",
+   "track": 5,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/c0/a2/72c0a205-9e44-0b8f-f74e-1bbf8c9539de/mzaf_16357971775186847326.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165125,
+   "title": "Ask Me Why",
+   "album": "please-please-me",
+   "track": 6,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/50/66/d0/5066d08d-07f8-4ff1-83d9-1ed9b5cf016b/mzaf_7430493782173437476.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165126,
+   "title": "Please Please Me",
+   "album": "please-please-me",
+   "track": 7,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/81/eb/a3/81eba328-af34-074b-42e4-282347200e52/mzaf_16859398385869441809.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165128,
+   "title": "Love Me Do",
+   "album": "please-please-me",
+   "track": 8,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/cd/b5/0dcdb53d-e336-d5f5-be7c-927bda09785e/mzaf_2684842830409832377.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165130,
+   "title": "P.S. I Love You",
+   "album": "please-please-me",
+   "track": 9,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/89/ad/3089ad65-3d94-33e2-4c8d-e60219c0522f/mzaf_10077895806964988015.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165131,
+   "title": "Baby It's You",
+   "album": "please-please-me",
+   "track": 10,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/f0/22/69f02249-6de4-4d2c-5c7e-2841f991ed5c/mzaf_3515317221921161756.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165132,
+   "title": "Do You Want to Know a Secret",
+   "album": "please-please-me",
+   "track": 11,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ca/65/d7/ca65d70d-6730-286d-0e46-adb676b7ed2a/mzaf_7600185218231817592.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165134,
+   "title": "A Taste of Honey",
+   "album": "please-please-me",
+   "track": 12,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/28/0b/eb280b3f-0762-6e24-ce8a-665e7f1b91e2/mzaf_16011902430345757095.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165135,
+   "title": "There's a Place",
+   "album": "please-please-me",
+   "track": 13,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/c4/7b/adc47b4c-07bb-0afa-81b5-08030e78d725/mzaf_3451903390115071613.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165136,
+   "title": "Twist and Shout",
+   "album": "please-please-me",
+   "track": 14,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a1/da/74/a1da7475-c355-8ecf-f46a-2ba0e8571561/mzaf_6982524764313957424.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164369,
+   "title": "It Won't Be Long",
+   "album": "with-the-beatles",
+   "track": 1,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/7c/0f/357c0f89-32ba-e973-40af-45fabed7f6f1/mzaf_6844777059435912431.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164618,
+   "title": "All I've Got to Do",
+   "album": "with-the-beatles",
+   "track": 2,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/d4/5a/4cd45abb-3e9c-1e3c-0fda-2926fe1c2913/mzaf_16944802915920195628.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164625,
+   "title": "All My Loving",
+   "album": "with-the-beatles",
+   "track": 3,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c6/63/e8/c663e8c5-2eba-3d76-7029-c4dd8f54d390/mzaf_6995625099006091658.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164627,
+   "title": "Don't Bother Me",
+   "album": "with-the-beatles",
+   "track": 4,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/1b/a5/111ba568-996f-158a-22a3-c7033d57efa5/mzaf_7618915772367971763.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164630,
+   "title": "Little Child",
+   "album": "with-the-beatles",
+   "track": 5,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/b5/fd/8eb5fdb0-65b3-1f82-047e-1f409fc8eab0/mzaf_8958113381409088731.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164632,
+   "title": "Till There Was You",
+   "album": "with-the-beatles",
+   "track": 6,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/a3/2b/7da32b7f-35c4-9806-f730-b02c5909ac2e/mzaf_10322762343093072298.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164635,
+   "title": "Please Mister Postman",
+   "album": "with-the-beatles",
+   "track": 7,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/6e/03/686e0312-8bbd-104d-fd93-5756a6745904/mzaf_15992124318876983130.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164828,
+   "title": "Roll Over Beethoven",
+   "album": "with-the-beatles",
+   "track": 8,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/3d/9e/5f3d9e19-b964-011d-2e56-5cfc17bd85aa/mzaf_15554490276398337115.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164830,
+   "title": "Hold Me Tight",
+   "album": "with-the-beatles",
+   "track": 9,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7c/6c/2b/7c6c2b0a-adaf-8449-0cf8-e65d764a176b/mzaf_613775344420533420.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164832,
+   "title": "You Really Got a Hold On Me",
+   "album": "with-the-beatles",
+   "track": 10,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/2b/71/8c2b7168-4dd2-b986-1980-71671845c4d7/mzaf_11013538907975418703.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164834,
+   "title": "I Wanna Be Your Man",
+   "album": "with-the-beatles",
+   "track": 11,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/43/fa/4d43fa74-5b74-a329-1e6d-361fd7a47f6a/mzaf_17993094717565231960.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164847,
+   "title": "Devil In Her Heart",
+   "album": "with-the-beatles",
+   "track": 12,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/f2/66/b8f266ec-09e7-ed37-e3e7-a15556548dc3/mzaf_870357884348747381.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165031,
+   "title": "Not a Second Time",
+   "album": "with-the-beatles",
+   "track": 13,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/f7/07/e7f70717-c224-a544-1310-d384f71b55a5/mzaf_1227747224213914719.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165034,
+   "title": "Money (That's What I Want)",
+   "album": "with-the-beatles",
+   "track": 14,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/55/2c/6e552c2d-b04e-68b9-5d8b-e244105bc919/mzaf_9926745349324339408.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164417,
+   "title": "A Hard Day's Night",
+   "album": "a-hard-days-night",
+   "track": 1,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/fc/b6/fffcb61c-6eae-4bfc-0aeb-2c108e37daa5/mzaf_8090789301194267540.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164418,
+   "title": "I Should Have Known Better",
+   "album": "a-hard-days-night",
+   "track": 2,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/7d/4c/4e7d4c41-1d13-502d-0d2c-ac9d019df532/mzaf_18301240371774537660.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164419,
+   "title": "If I Fell",
+   "album": "a-hard-days-night",
+   "track": 3,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/64/e5/74/64e574ae-bc3c-5f15-2111-622ecf974e82/mzaf_9634985036031355975.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164420,
+   "title": "I'm Happy Just to Dance with You",
+   "album": "a-hard-days-night",
+   "track": 4,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/05/47/870547f6-488a-9a9f-b39e-41b7b126254f/mzaf_17456455336072154726.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164421,
+   "title": "And I Love Her",
+   "album": "a-hard-days-night",
+   "track": 5,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/e0/95/43e095c6-ef7c-d45a-7fbe-ab89b37e0336/mzaf_18008742720880760686.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164422,
+   "title": "Tell Me Why",
+   "album": "a-hard-days-night",
+   "track": 6,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/4b/38/5b4b384b-c1a2-0079-07d6-66c906240af4/mzaf_18341892216980991109.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164423,
+   "title": "Can't Buy Me Love",
+   "album": "a-hard-days-night",
+   "track": 7,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/1d/4b/1c1d4b36-db20-02bd-d867-0808fdbb120d/mzaf_12888580731973632250.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164424,
+   "title": "Any Time at All",
+   "album": "a-hard-days-night",
+   "track": 8,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/41/76/3c4176d9-16ed-5c96-3cae-cf17a205ae8c/mzaf_10052537713175213915.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164425,
+   "title": "I'll Cry Instead",
+   "album": "a-hard-days-night",
+   "track": 9,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/5b/7f/ff5b7f33-8b34-7287-2f39-2f764296d45a/mzaf_6414796123592208694.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164427,
+   "title": "Things We Said Today",
+   "album": "a-hard-days-night",
+   "track": 10,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/a2/63/eaa26308-2cb4-89ca-cb58-262caae55098/mzaf_13700082623910175934.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164428,
+   "title": "When I Get Home",
+   "album": "a-hard-days-night",
+   "track": 11,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/37/8b/0c378b7f-ce1b-ccd8-0947-a8198d2ac9d0/mzaf_17980975256281431372.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164429,
+   "title": "You Can't Do That",
+   "album": "a-hard-days-night",
+   "track": 12,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/82/88/4a828826-8b05-42c1-a52e-40202ebcbc2b/mzaf_15973712772313009250.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164581,
+   "title": "I'll Be Back",
+   "album": "a-hard-days-night",
+   "track": 13,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/db/b7/4adbb72b-7611-9bf7-6f92-8584d1d97eea/mzaf_4961666064540295044.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165006,
+   "title": "No Reply",
+   "album": "beatles-for-sale",
+   "track": 1,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/a6/58/1ea658e2-fb1f-5bec-16b8-2cab84ab57cb/mzaf_13102123510794469019.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165091,
+   "title": "I'm a Loser",
+   "album": "beatles-for-sale",
+   "track": 2,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/73/0a/94730aa0-340d-c076-5b4f-874244d0e463/mzaf_15634634233920924009.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165093,
+   "title": "Baby's In Black",
+   "album": "beatles-for-sale",
+   "track": 3,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/18/59/ef/1859ef38-9809-c507-f6c5-bdee1a6999f7/mzaf_5943216366601761926.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165094,
+   "title": "Rock and Roll Music",
+   "album": "beatles-for-sale",
+   "track": 4,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/c5/21/b0c5216b-d9ce-8933-4630-9ed907c0f0e7/mzaf_14021245957849685210.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165095,
+   "title": "I'll Follow the Sun",
+   "album": "beatles-for-sale",
+   "track": 5,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/70/33/47703363-85f2-02d1-daf3-c8830d09ff21/mzaf_14520623727416903032.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165097,
+   "title": "Mr. Moonlight",
+   "album": "beatles-for-sale",
+   "track": 6,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/da/49/ecda49b9-7928-7bb4-db4f-97075cb0d24f/mzaf_4728380765826368224.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165098,
+   "title": "Kansas City / Hey-Hey-Hey-Hey!",
+   "album": "beatles-for-sale",
+   "track": 7,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/25/ab/4b25ab61-b14a-f2e8-deca-7603446e0ffd/mzaf_15673960978984743488.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165099,
+   "title": "Eight Days a Week",
+   "album": "beatles-for-sale",
+   "track": 8,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/62/fa/7662fa75-0451-dba5-2907-8410b90f2e5b/mzaf_18104468157067362692.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165100,
+   "title": "Words of Love",
+   "album": "beatles-for-sale",
+   "track": 9,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/5d/60/6e5d6056-dcc4-63ec-d0c4-3d2cd2a7699f/mzaf_543940502461520960.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165102,
+   "title": "Honey Don't",
+   "album": "beatles-for-sale",
+   "track": 10,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/22/94/552294ac-2cb9-ae29-aeab-ca3c863f795b/mzaf_17684268609695979962.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165103,
+   "title": "Every Little Thing",
+   "album": "beatles-for-sale",
+   "track": 11,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/79/d5/10/79d51030-f3ac-70ea-ea52-2d0adf7af15f/mzaf_1451878309348534334.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165104,
+   "title": "I Don't Want to Spoil the Party",
+   "album": "beatles-for-sale",
+   "track": 12,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/c2/03/1bc20350-fa15-2645-fe7d-33c6bf999439/mzaf_2974302632467910640.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165105,
+   "title": "What You're Doing",
+   "album": "beatles-for-sale",
+   "track": 13,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/06/fe/9606feba-23c1-5146-ecf3-62c36c61a8fa/mzaf_10860270376138593098.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165107,
+   "title": "Everybody's Trying to Be My Baby",
+   "album": "beatles-for-sale",
+   "track": 14,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/db/ae/9ddbaecf-d69c-69a9-200d-1f11c3530d2a/mzaf_16701789657042303787.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164536,
+   "title": "Help!",
+   "album": "help",
+   "track": 1,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/c1/c1/90c1c133-02e3-255d-3a0d-e70c5a404bc5/mzaf_14127376946151186172.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164543,
+   "title": "The Night Before",
+   "album": "help",
+   "track": 2,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/38/f7/c738f7b6-15c6-ea24-3894-150cb8a00688/mzaf_11200100865971020167.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164546,
+   "title": "You've Got to Hide Your Love Away",
+   "album": "help",
+   "track": 3,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/df/14/32df1436-c495-cdf3-dfef-341590e770c0/mzaf_8949550550680732252.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164547,
+   "title": "I Need You",
+   "album": "help",
+   "track": 4,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/23/84/33238430-5970-5d6b-b9a0-b2ef3cca747d/mzaf_3585012024232521180.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164666,
+   "title": "Another Girl",
+   "album": "help",
+   "track": 5,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8c/bd/5d/8cbd5d77-7f98-3300-c2ba-66a8dc42e923/mzaf_15155547157464042323.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164668,
+   "title": "You're Going to Lose That Girl",
+   "album": "help",
+   "track": 6,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/7f/06/747f06b5-4bba-a0d6-6e83-cd529303f9a1/mzaf_638191035538542135.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164669,
+   "title": "Ticket to Ride",
+   "album": "help",
+   "track": 7,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/58/5d/06585d28-684c-b319-fc9e-3c38658d048a/mzaf_680399913916269098.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164761,
+   "title": "Act Naturally",
+   "album": "help",
+   "track": 8,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/a8/00/99a8007d-08de-ee47-f9ef-0987da183c59/mzaf_14978092716662274059.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164762,
+   "title": "It's Only Love",
+   "album": "help",
+   "track": 9,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/d8/77/0ed8772d-fb0d-56c9-3441-ff30b1656f03/mzaf_6906250038063590259.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164798,
+   "title": "You Like Me Too Much",
+   "album": "help",
+   "track": 10,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/d6/d6/5ed6d627-91e3-12b4-9682-d887b6d514d2/mzaf_14371613827168285609.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164800,
+   "title": "Tell Me What You See",
+   "album": "help",
+   "track": 11,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/1b/43/ba1b4344-0ac5-3a1d-a8b3-62af82502c15/mzaf_1277418653178204358.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164801,
+   "title": "I've Just Seen a Face",
+   "album": "help",
+   "track": 12,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b5/be/b7/b5beb72f-3dde-c572-5938-07c144abe695/mzaf_1749269943218750401.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164805,
+   "title": "Yesterday",
+   "album": "help",
+   "track": 13,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/69/2d/d1692d74-fe32-c676-7a1d-00deacae1644/mzaf_11316115358642175957.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164807,
+   "title": "Dizzy Miss Lizzy",
+   "album": "help",
+   "track": 14,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/97/99/119799c2-c907-a094-1aae-4f26adc4e932/mzaf_1853848603641935640.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164364,
+   "title": "Drive My Car",
+   "album": "rubber-soul",
+   "track": 1,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/7f/55/867f5561-777d-75d8-2a72-cbdc95d95a6d/mzaf_14572160415332596230.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164370,
+   "title": "Norwegian Wood (This Bird Has Flown)",
+   "album": "rubber-soul",
+   "track": 2,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/0f/fa/880ffa54-5d93-74bc-a72d-a6172eb30874/mzaf_3345449973631871314.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164612,
+   "title": "You Won't See Me",
+   "album": "rubber-soul",
+   "track": 3,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c6/4c/f6/c64cf689-e24f-ee7e-6343-6bdececac4f1/mzaf_12130161837289841926.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164614,
+   "title": "Nowhere Man",
+   "album": "rubber-soul",
+   "track": 4,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/5a/a9/445aa90f-6d46-9441-af4d-f8379f45d322/mzaf_2373566701368262191.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164623,
+   "title": "Think For Yourself",
+   "album": "rubber-soul",
+   "track": 5,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/48/08/4148085c-379b-0f18-e45b-d801a1bda09a/mzaf_11935502651438411720.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164626,
+   "title": "The Word",
+   "album": "rubber-soul",
+   "track": 6,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/f8/71/def871fe-4900-8e55-1181-14d1abbe7bc7/mzaf_3162629202131882351.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164629,
+   "title": "Michelle",
+   "album": "rubber-soul",
+   "track": 7,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/0e/ad/740ead5d-a518-3b89-42b7-18080c270872/mzaf_18211500609417818063.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164631,
+   "title": "What Goes On",
+   "album": "rubber-soul",
+   "track": 8,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/7d/b0/6f7db044-4519-957f-9dfc-e7ddf1c4de4e/mzaf_7188135373159038628.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164634,
+   "title": "Girl",
+   "album": "rubber-soul",
+   "track": 9,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/b2/b8/6ab2b8b9-5d43-b9e3-8cfb-487c409f4911/mzaf_14283049141198221160.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164821,
+   "title": "I'm Looking Through You",
+   "album": "rubber-soul",
+   "track": 10,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/0b/f6/140bf6a8-530f-8180-1666-ca0234719193/mzaf_5124017476812220455.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164829,
+   "title": "In My Life",
+   "album": "rubber-soul",
+   "track": 11,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/94/06/17940675-693d-18b7-976c-da14f9a421de/mzaf_9990485107419671881.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164831,
+   "title": "Wait",
+   "album": "rubber-soul",
+   "track": 12,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/05/1f/a3051fd7-a8d6-097d-6b93-dab9917526c8/mzaf_9095655641470434778.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164833,
+   "title": "If I Needed Someone",
+   "album": "rubber-soul",
+   "track": 13,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/47/07/f24707ca-30c1-397f-9d34-c9939e5411a2/mzaf_11188993313508837248.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164846,
+   "title": "Run For Your Life",
+   "album": "rubber-soul",
+   "track": 14,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/3b/c3/523bc37d-9b90-9b7e-9a4e-3ffa6e3f699a/mzaf_8390992098919409499.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164799,
+   "title": "Taxman",
+   "album": "revolver",
+   "track": 1,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/dd/58/dedd5821-3d2b-8e8e-a2bc-09fdb1edc7f0/mzaf_5061022832788239345.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164806,
+   "title": "Eleanor Rigby",
+   "album": "revolver",
+   "track": 2,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/09/83/99098388-9516-8d3b-df47-594bf758d1c2/mzaf_1133000424273343422.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164808,
+   "title": "I'm Only Sleeping",
+   "album": "revolver",
+   "track": 3,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/98/3a/26983aae-9e0e-4875-d516-d3faa416ee69/mzaf_17067762244856883666.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164815,
+   "title": "Love You To",
+   "album": "revolver",
+   "track": 4,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/eb/cf/4eebcffb-7af9-3c5f-def2-6ae674b992e3/mzaf_12736864593528727637.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164817,
+   "title": "Here, There and Everywhere",
+   "album": "revolver",
+   "track": 5,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b6/0c/48/b60c483c-55cd-db4d-bd87-03cdd4f46f89/mzaf_4424978574262499872.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165123,
+   "title": "Yellow Submarine",
+   "album": "revolver",
+   "track": 6,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/2a/2d/792a2d6f-76c6-3b06-2d9a-3300c66b5392/mzaf_116670831548903127.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165129,
+   "title": "She Said She Said",
+   "album": "revolver",
+   "track": 7,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/5b/19/5c5b190a-e18e-8291-3670-edad463dca47/mzaf_18195521700256247794.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165133,
+   "title": "Good Day Sunshine",
+   "album": "revolver",
+   "track": 8,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/e5/bb/f2e5bb06-9bec-cc94-9b54-cd4d506e331b/mzaf_10962389671235359796.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165137,
+   "title": "And Your Bird Can Sing",
+   "album": "revolver",
+   "track": 9,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/d3/59/00d359fd-d952-104d-4bf7-87c8eaf51e1b/mzaf_16464256343827414315.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165139,
+   "title": "For No One",
+   "album": "revolver",
+   "track": 10,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/9d/d9/009dd903-d922-5151-1a61-b199698fa47e/mzaf_3741004214175128395.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165143,
+   "title": "Doctor Robert",
+   "album": "revolver",
+   "track": 11,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/9f/48/f29f48a2-1937-579b-783e-0616126b87ac/mzaf_10296342485585751004.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165144,
+   "title": "I Want to Tell You",
+   "album": "revolver",
+   "track": 12,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/a9/60/c7a96082-7d01-98d5-2cc3-37cddebc8cf8/mzaf_9930203297100684964.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165146,
+   "title": "Got to Get You Into My Life",
+   "album": "revolver",
+   "track": 13,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/30/a0/5b30a0ee-852c-47fe-f00a-b18bb65df1c7/mzaf_10230361220597949407.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165147,
+   "title": "Tomorrow Never Knows",
+   "album": "revolver",
+   "track": 14,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/32/5c/06325cdd-595a-1d3c-70cb-edbf95f12180/mzaf_12201596573310501527.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164721,
+   "title": "Sgt. Pepper's Lonely Hearts Club Band",
+   "album": "sgt-pepper",
+   "track": 1,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/22/f5/9b22f548-8a0a-ea37-b2e0-e8a1d842ac53/mzaf_7903979477129263269.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164851,
+   "title": "With a Little Help From My Friends",
+   "album": "sgt-pepper",
+   "track": 2,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/af/59/0daf59c2-2dbd-d343-500d-97776fac94e0/mzaf_11107756826099585353.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164852,
+   "title": "Lucy In the Sky with Diamonds",
+   "album": "sgt-pepper",
+   "track": 3,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/86/21/968621d4-d2d3-fd21-b470-ca94381df068/mzaf_12457232456006444049.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164853,
+   "title": "Getting Better",
+   "album": "sgt-pepper",
+   "track": 4,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/77/5e/70775e5e-c5b4-5f81-96f5-665284c63a23/mzaf_18073614447595642592.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164856,
+   "title": "Fixing a Hole",
+   "album": "sgt-pepper",
+   "track": 5,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/73/85/29738505-ce4c-765b-e199-2b07c75a58cc/mzaf_8019861105758566757.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164863,
+   "title": "She's Leaving Home",
+   "album": "sgt-pepper",
+   "track": 6,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/f6/5b/aff65b14-9e09-5fc4-bdff-39fb4e9a030e/mzaf_13347764625664095441.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164864,
+   "title": "Being For the Benefit of Mr. Kite!",
+   "album": "sgt-pepper",
+   "track": 7,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/0c/c7/d90cc7af-5cd4-c8f0-e89d-a7fad2551fd6/mzaf_11611544824072680433.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164865,
+   "title": "Within You Without You",
+   "album": "sgt-pepper",
+   "track": 8,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/e3/6e/dce36e56-9665-655f-619f-9471f31b0b53/mzaf_17469088636781284022.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164866,
+   "title": "When I'm Sixty-Four",
+   "album": "sgt-pepper",
+   "track": 9,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/18/15/65181574-1c2b-28f6-2d5d-63905cb70fa8/mzaf_12727460023644135876.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165153,
+   "title": "Lovely Rita",
+   "album": "sgt-pepper",
+   "track": 10,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/b6/b5/91b6b5ec-f336-d72e-8191-a332005a85d7/mzaf_14941051537934156314.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165162,
+   "title": "Good Morning Good Morning",
+   "album": "sgt-pepper",
+   "track": 11,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8c/8d/a9/8c8da9e5-115f-b965-8c89-a5cfe9192e95/mzaf_16930222020010467734.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165163,
+   "title": "Sgt. Pepper's Lonely Hearts Club Band (Reprise)",
+   "album": "sgt-pepper",
+   "track": 12,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/2b/9f/2a2b9f04-a394-dba7-8d1f-43e64b3aac1e/mzaf_5933013351151757848.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441165168,
+   "title": "A Day In the Life",
+   "album": "sgt-pepper",
+   "track": 13,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/59/67/2b5967b0-a5ee-bf1c-2898-180985b27caa/mzaf_2648972463908296657.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441163496,
+   "title": "Magical Mystery Tour",
+   "album": "magical-mystery-tour",
+   "track": 1,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/83/64/ae8364ca-1a09-60f9-e514-9d118bd1d0d1/mzaf_17781712393021146609.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441163498,
+   "title": "The Fool On the Hill",
+   "album": "magical-mystery-tour",
+   "track": 2,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/49/55/94495500-c95a-e20b-ec14-2d62c17f973c/mzaf_31600546585939024.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441163499,
+   "title": "Flying",
+   "album": "magical-mystery-tour",
+   "track": 3,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/a5/c4/1ca5c41f-8d28-d8f8-379d-e7f5747f1b6e/mzaf_12360555124809329277.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441163743,
+   "title": "Blue Jay Way",
+   "album": "magical-mystery-tour",
+   "track": 4,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/a4/9a/74a49ada-7530-a928-9bff-18e4d75e9e2a/mzaf_7607275845783049054.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441163745,
+   "title": "Your Mother Should Know",
+   "album": "magical-mystery-tour",
+   "track": 5,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/17/06/0f17069c-1318-67b7-b106-6d092707534e/mzaf_3681281536483447584.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441163753,
+   "title": "I Am the Walrus",
+   "album": "magical-mystery-tour",
+   "track": 6,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/81/94/9e/81949e23-ca01-e0ac-de44-f3edfc2759f1/mzaf_2685661100887786349.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441163755,
+   "title": "Hello, Goodbye",
+   "album": "magical-mystery-tour",
+   "track": 7,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/ec/3a/d3ec3aa8-b89f-22c8-818d-21dadeb7f8c9/mzaf_9172963447154933282.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441163771,
+   "title": "Strawberry Fields Forever",
+   "album": "magical-mystery-tour",
+   "track": 8,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/50/dc/3e/50dc3ea7-0c12-3a54-cbfa-874c8e1e9730/mzaf_8056056744713597418.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441163777,
+   "title": "Penny Lane",
+   "album": "magical-mystery-tour",
+   "track": 9,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/ec/2a/62ec2a88-e671-7d8e-0356-8109836b6655/mzaf_12791907294675235647.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441163778,
+   "title": "Baby, You're a Rich Man",
+   "album": "magical-mystery-tour",
+   "track": 10,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/5d/67/b25d6749-05d0-79e5-4b99-9ad6253dca23/mzaf_5243488430056229685.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441163780,
+   "title": "All You Need Is Love",
+   "album": "magical-mystery-tour",
+   "track": 11,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/5e/48/d85e48bb-faa1-83c4-acfd-9579483eadd8/mzaf_6692474015681258829.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441133197,
+   "title": "Back In the U.S.S.R.",
+   "album": "white-album",
+   "track": 1,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/f0/f9/22f0f9be-e890-d547-9bd9-22b039d11ca1/mzaf_67748781079386670.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441133428,
+   "title": "Dear Prudence",
+   "album": "white-album",
+   "track": 2,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/e6/b1/67e6b144-5bab-33ef-ca80-4e00a90b1045/mzaf_5657385464291037677.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441133436,
+   "title": "Glass Onion",
+   "album": "white-album",
+   "track": 3,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/14/e0/2914e098-9bfe-2e54-886a-49c4bb8769e7/mzaf_14499958596048445037.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441133613,
+   "title": "Ob-La-Di, Ob-La-Da",
+   "album": "white-album",
+   "track": 4,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/ee/e7/c2eee730-8947-7cdd-45f3-e9c0e373d010/mzaf_14763310702600918980.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441133624,
+   "title": "Wild Honey Pie",
+   "album": "white-album",
+   "track": 5,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/df/ee/e7dfee87-71f4-8151-d20e-7e44599708ab/mzaf_5545086085773063128.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441133634,
+   "title": "The Continuing Story of Bungalow Bill",
+   "album": "white-album",
+   "track": 6,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/81/97/0f819776-763e-b604-17a3-445f242a8349/mzaf_6262937726896743310.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441133644,
+   "title": "While My Guitar Gently Weeps",
+   "album": "white-album",
+   "track": 7,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/93/8b/03938bd3-3ffe-919b-fd7a-88aa675a1f4d/mzaf_12972449021563558427.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441133681,
+   "title": "Happiness Is a Warm Gun",
+   "album": "white-album",
+   "track": 8,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/b4/3a/95b43a7d-e13c-cd61-9296-e5dd78284992/mzaf_6113965096857412735.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441133690,
+   "title": "Martha My Dear",
+   "album": "white-album",
+   "track": 9,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/c8/43/a5c84376-4f6f-3da0-2214-b83cbd245e8d/mzaf_7472038306721341683.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441133702,
+   "title": "I'm So Tired",
+   "album": "white-album",
+   "track": 10,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/6c/32/646c327f-6d27-fe99-bd6d-2bae95d5a7d7/mzaf_16704082078337472825.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441133834,
+   "title": "Blackbird",
+   "album": "white-album",
+   "track": 11,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d7/a8/7c/d7a87c46-c7c1-ad50-f7df-d69f9e5c7b30/mzaf_2918272753652652091.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441133850,
+   "title": "Piggies",
+   "album": "white-album",
+   "track": 12,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/35/d3/bc35d3a1-522e-dae0-977d-cf3cade699c1/mzaf_9012381682562619136.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441133857,
+   "title": "Rocky Raccoon",
+   "album": "white-album",
+   "track": 13,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/64/bb/0264bb09-a713-da19-0348-750a9a646c0c/mzaf_17075359265657335246.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441133893,
+   "title": "Don't Pass Me By",
+   "album": "white-album",
+   "track": 14,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/41/8a/97418a66-1ab9-752e-b9bc-74d79cd892b1/mzaf_6835298344929508780.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441133902,
+   "title": "Why Don't We Do It In the Road?",
+   "album": "white-album",
+   "track": 15,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/c0/85/8cc085e7-48b9-4694-0ffd-692639e4cc3b/mzaf_8262776534008165458.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441133910,
+   "title": "I Will",
+   "album": "white-album",
+   "track": 16,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/8e/f9/4e8ef96b-7788-fa58-dc28-0393f74993ac/mzaf_15969866773391334274.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441133915,
+   "title": "Julia",
+   "album": "white-album",
+   "track": 17,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/3d/03/273d0374-e837-a467-5b46-1800a24bc073/mzaf_1944140069882186760.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441134086,
+   "title": "Birthday",
+   "album": "white-album",
+   "track": 1,
+   "disc": 2,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/40/76/cc4076a1-9000-808c-7079-d17a9a615ea9/mzaf_3399960243570605978.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441134092,
+   "title": "Yer Blues",
+   "album": "white-album",
+   "track": 2,
+   "disc": 2,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/8f/d6/2d8fd698-1061-9e8c-fe5e-185d5d9f4a18/mzaf_4051329669474549271.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441134096,
+   "title": "Mother Nature's Son",
+   "album": "white-album",
+   "track": 3,
+   "disc": 2,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/c6/80/a9c68056-6716-ddbd-590d-8826dca247ca/mzaf_4283108596879895312.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441134192,
+   "title": "Everybody's Got Something to Hide Except Me and My Monkey",
+   "album": "white-album",
+   "track": 4,
+   "disc": 2,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/d1/54/71d1543a-dbf9-2b89-93dc-2991569d12e5/mzaf_6144556047288352850.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441134198,
+   "title": "Sexy Sadie",
+   "album": "white-album",
+   "track": 5,
+   "disc": 2,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/60/f4/b560f45d-165f-127d-8ebf-6d5de5cca036/mzaf_9994696373807574194.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441134207,
+   "title": "Helter Skelter",
+   "album": "white-album",
+   "track": 6,
+   "disc": 2,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/ed/ab/c9edabe4-71a6-0513-e4d1-c3fb9a6391a9/mzaf_3133377077883364914.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441134213,
+   "title": "Long, Long, Long",
+   "album": "white-album",
+   "track": 7,
+   "disc": 2,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/63/22/6a632222-dfeb-c67a-b4e3-17fd345ca371/mzaf_3535245362811189036.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441134376,
+   "title": "Revolution 1",
+   "album": "white-album",
+   "track": 8,
+   "disc": 2,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/5d/c4/235dc4c0-a141-8083-25ba-aa19b9cab128/mzaf_17501815019835281894.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441134393,
+   "title": "Honey Pie",
+   "album": "white-album",
+   "track": 9,
+   "disc": 2,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/81/6d/6b816df6-4416-627d-872b-f9b8b92c9d9c/mzaf_3544895817228006977.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441134470,
+   "title": "Savoy Truffle",
+   "album": "white-album",
+   "track": 10,
+   "disc": 2,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/27/5a/e4275a32-249b-3fe7-9330-cb0148f7964c/mzaf_4794866333162775521.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441134477,
+   "title": "Cry Baby Cry",
+   "album": "white-album",
+   "track": 11,
+   "disc": 2,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/62/db/6b62db39-7758-91a8-9685-f4f8a2c3c6c7/mzaf_6158011373190417555.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441134482,
+   "title": "Revolution 9",
+   "album": "white-album",
+   "track": 12,
+   "disc": 2,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/dc/86/f2dc8605-b92c-f3d4-3cca-d4c1be7c5429/mzaf_3638153306800980565.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441134487,
+   "title": "Good Night",
+   "album": "white-album",
+   "track": 13,
+   "disc": 2,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/a2/02/3ba202be-7d8c-2884-f1e6-c87bbd76b451/mzaf_11243006028340059057.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164527,
+   "title": "Only a Northern Song",
+   "album": "yellow-submarine",
+   "track": 2,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/46/36/d146363e-8593-7efa-39cd-3149c1d7e763/mzaf_2262831597239807359.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164528,
+   "title": "All Together Now",
+   "album": "yellow-submarine",
+   "track": 3,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/3b/8a/dc3b8ae9-2771-2445-dfec-4475b9323ca5/mzaf_4281523162950501858.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164529,
+   "title": "Hey Bulldog",
+   "album": "yellow-submarine",
+   "track": 4,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/d2/06/11d2063e-17f2-cd64-d379-d2a046eb19d4/mzaf_6885507254713721676.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164530,
+   "title": "It's All Too Much",
+   "album": "yellow-submarine",
+   "track": 5,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/7d/b4/347db420-1631-3d9e-7f50-cd5a5d4a9664/mzaf_16348892704047134607.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164430,
+   "title": "Come Together",
+   "album": "abbey-road",
+   "track": 1,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/65/7c/26657c20-9fec-56d6-55ff-61a76996f19b/mzaf_6128091568231335556.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164582,
+   "title": "Something",
+   "album": "abbey-road",
+   "track": 2,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/a4/c5/5ca4c55e-d3de-9945-b72f-7dd4874cf1ff/mzaf_4930102790747210494.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164584,
+   "title": "Maxwell's Silver Hammer",
+   "album": "abbey-road",
+   "track": 3,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/02/b2/0402b227-6472-b345-e8b1-aba49224e0b2/mzaf_13195209744120881571.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164585,
+   "title": "Oh! Darling",
+   "album": "abbey-road",
+   "track": 4,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/50/85/1d/50851d84-70e1-0eed-87b5-1128f9e7582c/mzaf_4664492416619286858.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164586,
+   "title": "Octopus's Garden",
+   "album": "abbey-road",
+   "track": 5,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/50/fe/4b/50fe4b74-a835-a80b-a07b-3ae60481e77f/mzaf_6303836044308878033.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164587,
+   "title": "I Want You (She's So Heavy)",
+   "album": "abbey-road",
+   "track": 6,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9b/f4/76/9bf47678-40a7-5857-c861-6825ce5be7ef/mzaf_17876242402264476969.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164589,
+   "title": "Here Comes the Sun",
+   "album": "abbey-road",
+   "track": 7,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/7d/83/cd7d834f-34bf-7be0-1647-0fb0920d25a7/mzaf_5281747653026802926.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164590,
+   "title": "Because",
+   "album": "abbey-road",
+   "track": 8,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/b3/7c/65b37cfb-0380-721d-2825-a150c0c726dc/mzaf_1484726679816892686.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164593,
+   "title": "You Never Give Me Your Money",
+   "album": "abbey-road",
+   "track": 9,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/b0/58/84b058e6-5c6a-bf94-22d8-9142179d587f/mzaf_14218346317554070350.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164594,
+   "title": "Sun King",
+   "album": "abbey-road",
+   "track": 10,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/73/9b/a8/739ba88b-69d6-f2df-c216-ccedeb80e744/mzaf_13834255946649189977.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164595,
+   "title": "Mean Mr. Mustard",
+   "album": "abbey-road",
+   "track": 11,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/20/40/fa2040ca-3d77-ed54-144a-62be19de9331/mzaf_14492423350968635212.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164596,
+   "title": "Polythene Pam",
+   "album": "abbey-road",
+   "track": 12,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/2b/02/fb2b0273-ba2d-e7a7-9e6d-234269f92343/mzaf_12634428456671086327.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164599,
+   "title": "She Came In Through the Bathroom Window",
+   "album": "abbey-road",
+   "track": 13,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/40/27/dd4027f4-4074-ad2b-5789-5983332617dc/mzaf_4474672549551533178.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164600,
+   "title": "Golden Slumbers",
+   "album": "abbey-road",
+   "track": 14,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/1e/30/151e3063-df9a-bcea-5c0f-975e17f01278/mzaf_12375188615933412390.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164601,
+   "title": "Carry That Weight",
+   "album": "abbey-road",
+   "track": 15,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/27/91/d62791ce-87ae-b04b-47a5-6789388ca957/mzaf_15183561771280595927.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164602,
+   "title": "The End",
+   "album": "abbey-road",
+   "track": 16,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/63/2c/95632c29-6d58-5f88-5d00-f62c785c05c5/mzaf_5883284949007402576.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164603,
+   "title": "Her Majesty",
+   "album": "abbey-road",
+   "track": 17,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/b2/b6/87b2b6f4-228a-ad33-34cf-89076c4ed6c2/mzaf_10378183374089858202.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164497,
+   "title": "Two of Us",
+   "album": "let-it-be",
+   "track": 1,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/0d/8b/5b0d8bce-0f7d-9e03-f56c-e3a82f672939/mzaf_2233485587481573559.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164506,
+   "title": "Dig a Pony",
+   "album": "let-it-be",
+   "track": 2,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/ab/25/84ab2581-c3e1-0dac-fd86-91bdd42ff0d2/mzaf_5035541454010283870.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164675,
+   "title": "Across the Universe",
+   "album": "let-it-be",
+   "track": 3,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/af/ad/c1afadae-ba7b-1eea-9b50-71b337231d3e/mzaf_12921995535485868030.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164676,
+   "title": "I Me Mine",
+   "album": "let-it-be",
+   "track": 4,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/7c/12/787c1266-1275-d054-85cb-058b4a9a5c3e/mzaf_17396825145924185719.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164692,
+   "title": "Dig It",
+   "album": "let-it-be",
+   "track": 5,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/12/b5/dc12b52b-e194-b876-f7b2-9112e3ff1bc6/mzaf_4849798457112918857.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164738,
+   "title": "Let It Be",
+   "album": "let-it-be",
+   "track": 6,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/76/fd/6076fd8f-422a-d5e3-7b02-5953bc93cfbd/mzaf_3945462995290301839.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164741,
+   "title": "Maggie Mae",
+   "album": "let-it-be",
+   "track": 7,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/f9/d5/80f9d548-e41c-277a-286e-0bd87184c4bd/mzaf_3577164309400755806.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164742,
+   "title": "I've Got a Feeling",
+   "album": "let-it-be",
+   "track": 8,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/29/e6/3129e6da-131e-8c30-1391-9bef0a1db7bd/mzaf_12401318969005970767.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164748,
+   "title": "One After 909",
+   "album": "let-it-be",
+   "track": 9,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/9d/0b/2f9d0b03-db4e-9525-a4ad-93e9e2e0387c/mzaf_4514892713692137648.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164893,
+   "title": "The Long and Winding Road",
+   "album": "let-it-be",
+   "track": 10,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/fe/ea/cefeea20-f81c-bdec-810d-9d8261534439/mzaf_7841874808993242207.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164949,
+   "title": "For You Blue",
+   "album": "let-it-be",
+   "track": 11,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f0/f0/02/f0f002d7-9670-06c5-d51c-1b95244c7b16/mzaf_11415385804136881523.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441164953,
+   "title": "Get Back",
+   "album": "let-it-be",
+   "track": 12,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/b6/37/fcb637b1-d4a8-4503-3cf2-2461aa985442/mzaf_1593867703553255943.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441133426,
+   "title": "From Me to You",
+   "album": "past-masters",
+   "track": 2,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/e1/0d/00e10de3-4d10-1cd5-aff1-419fe1e9c4bc/mzaf_9171608047497709590.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441133434,
+   "title": "Thank You Girl",
+   "album": "past-masters",
+   "track": 3,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/ab/14/f0ab14d4-4cea-4db1-c2e5-6f24edaf1e1e/mzaf_16514814355822249532.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441133611,
+   "title": "She Loves You",
+   "album": "past-masters",
+   "track": 4,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/e2/17/61e21729-ed12-48f9-4ae7-07e6d59ada9a/mzaf_7974996827786664690.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441133621,
+   "title": "I'll Get You",
+   "album": "past-masters",
+   "track": 5,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/1d/1b/b41d1b9c-ddae-2615-52be-b84786419b89/mzaf_15179533891226445336.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441133632,
+   "title": "I Want to Hold Your Hand",
+   "album": "past-masters",
+   "track": 6,
+   "disc": 1,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/f2/52/acf2524f-9f07-933f-e099-42a8d0f45c64/mzaf_16527119621893589884.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441133642,
+   "title": "This Boy",
+   "album": "past-masters",
+   "track": 7,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/ad/2b/82ad2bcd-e04d-d9f1-4ed8-cbb11d17eccf/mzaf_1512155988855502192.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441133700,
+   "title": "Long Tall Sally",
+   "album": "past-masters",
+   "track": 10,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/18/f5/d8/18f5d849-c115-6d86-33c8-eadf4a26d887/mzaf_14845238722084719858.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441133710,
+   "title": "I Call Your Name",
+   "album": "past-masters",
+   "track": 11,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/a4/65/eda465c7-ec36-9ecc-4517-e64352c100f3/mzaf_12732426425050617167.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441133842,
+   "title": "Slow Down",
+   "album": "past-masters",
+   "track": 12,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/00/6c/d9006ce6-ddb7-0480-b9e1-f7a67706ee46/mzaf_10439381394449105349.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441133856,
+   "title": "Matchbox",
+   "album": "past-masters",
+   "track": 13,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/25/0a/1a250a92-15d6-9ba7-5a8c-87de45a87c1e/mzaf_8690154160314165075.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441133892,
+   "title": "I Feel Fine",
+   "album": "past-masters",
+   "track": 14,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/55/6f/f7556f14-97ca-6d6c-eab9-d166c5b91bd0/mzaf_2564467234342879040.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441133899,
+   "title": "She's a Woman",
+   "album": "past-masters",
+   "track": 15,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/21/de/7521de6e-ef54-0042-b090-41d593f08b23/mzaf_16901762933661498258.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441133908,
+   "title": "Bad Boy",
+   "album": "past-masters",
+   "track": 16,
+   "disc": 1,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/d0/f1/e0d0f108-e591-afda-73a8-5e65692ae2cb/mzaf_13655327105861807745.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441133912,
+   "title": "Yes It Is",
+   "album": "past-masters",
+   "track": 17,
+   "disc": 1,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/50/8f/20508f6d-22b7-bedb-c41c-b5648deeefcd/mzaf_13197611079195750972.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441134085,
+   "title": "I'm Down",
+   "album": "past-masters",
+   "track": 18,
+   "disc": 1,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/84/6c/4f846c5e-5a8c-12e5-24b0-63c703fa8a86/mzaf_15815031352190959942.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441134091,
+   "title": "Day Tripper",
+   "album": "past-masters",
+   "track": 1,
+   "disc": 2,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/31/8e/60318ecc-5cf5-9b9a-8f10-c39399da6f20/mzaf_7300227735835334377.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441134094,
+   "title": "We Can Work It Out",
+   "album": "past-masters",
+   "track": 2,
+   "disc": 2,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/01/0c/52010c53-f613-b226-9489-d8667b96bb47/mzaf_2686624206258890393.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441134100,
+   "title": "Paperback Writer",
+   "album": "past-masters",
+   "track": 3,
+   "disc": 2,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/4e/d5/634ed513-d8ea-9eab-a3db-e9ecb9bae625/mzaf_656866617124012419.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441134196,
+   "title": "Rain",
+   "album": "past-masters",
+   "track": 4,
+   "disc": 2,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f4/e3/bc/f4e3bc74-d4ba-0820-4588-ba1211b2734b/mzaf_17612694480047674708.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441134205,
+   "title": "Lady Madonna",
+   "album": "past-masters",
+   "track": 5,
+   "disc": 2,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/ef/a4/1fefa427-7fd7-267d-03fd-c43035019355/mzaf_5866461128364773747.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441134211,
+   "title": "The Inner Light",
+   "album": "past-masters",
+   "track": 6,
+   "disc": 2,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/cd/7d/14cd7dab-1d63-c328-8b4a-4cb49eb821d1/mzaf_16968170010697174975.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441134371,
+   "title": "Hey Jude",
+   "album": "past-masters",
+   "track": 7,
+   "disc": 2,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/79/29/0b79298a-62dd-0b35-b93e-8530f5a7711a/mzaf_7245259407320973793.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441134384,
+   "title": "Revolution",
+   "album": "past-masters",
+   "track": 8,
+   "disc": 2,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/08/be/9d08be7e-712d-65fe-093a-232a40d9807c/mzaf_12237070364508141943.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441134474,
+   "title": "Don't Let Me Down",
+   "album": "past-masters",
+   "track": 10,
+   "disc": 2,
+   "tier": "facil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/a1/ea/65a1ea71-b58e-9d5d-cded-e2075e269449/mzaf_17109639655304389742.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441134480,
+   "title": "The Ballad of John and Yoko",
+   "album": "past-masters",
+   "track": 11,
+   "disc": 2,
+   "tier": "medio",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b6/7a/73/b67a7362-0fa2-f109-68be-1fece0588500/mzaf_173066415659376943.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441134485,
+   "title": "Old Brown Shoe",
+   "album": "past-masters",
+   "track": 12,
+   "disc": 2,
+   "tier": "dificil",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/54/73/6f547345-8ccc-fa13-705e-5b65c2eaeba6/mzaf_17201457459096177126.plus.aac.p.m4a"
+  },
+  {
+   "id": 1441134710,
+   "title": "You Know My Name (Look Up the Number)",
+   "album": "past-masters",
+   "track": 15,
+   "disc": 2,
+   "tier": "buff",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/04/72/3f047249-0727-820e-6c39-71d5d66980dd/mzaf_15947762023466240233.plus.aac.p.m4a"
+  }
+ ]
+}

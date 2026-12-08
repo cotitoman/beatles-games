@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Beatles Games</title>
+  <meta name="description" content="Minijuegos de los Beatles: adivina la canción, ranking y perfiles." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rye&family=Monoton&family=Special+Elite&family=Shrikhand&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="psy-bg" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a href="#/" class="brand" aria-label="Inicio">
+      <span class="drum-mini" aria-hidden="true"><span>BG</span></span>
+      <span class="brand-text">Beatles <em>Games</em></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#/" data-route="home">Inicio</a>
+      <a href="#/jugar" data-route="jugar">Jugar</a>
+      <a href="#/ranking" data-route="ranking">Ranking</a>
+      <a href="#/discografia" data-route="discografia">Discografía</a>
+    </nav>
+    <div class="session" id="session"></div>
+  </header>
+
+  <main id="app" class="app" tabindex="-1"></main>
+
+  <footer class="footer">
+    <div class="crossing" aria-hidden="true">
+      <div class="walkers">
+        <span class="walker w1"></span><span class="walker w2"></span><span class="walker w3"></span><span class="walker w4"></span>
+      </div>
+    </div>
+    <p>Página de fans sin fines de lucro. Clips de audio y portadas servidos por la API pública de iTunes; todos los derechos pertenecen a sus dueños.</p>
+  </footer>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
