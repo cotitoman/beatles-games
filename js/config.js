@@ -14,5 +14,17 @@ export const MODES = {
 // Contrarreloj: tiempo total a elegir (segundos)
 export const TIME_ATTACK_DURATIONS = [60, 120, 180];
 
+// Trivia: segundos para responder cada pregunta, por dificultad
+export const TRIVIA = {
+  questions: 10,
+  seconds: { facil: 20, medio: 20, dificil: 15, buff: 15 },
+  blurb: {
+    facil: 'Lo básico: miembros, discos y canciones famosas.',
+    medio: 'Para quien conoce bien la historia de la banda.',
+    dificil: 'Grabaciones, estudios y detalles para fans.',
+    buff: 'Fechas exactas, números de catálogo y datos de sesión. Extremo.',
+  },
+};
+
 export const MAX_ATTEMPTS = 3;
 export const REVEAL_SECONDS = 5;

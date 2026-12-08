@@ -22,6 +22,12 @@ Página de minijuegos de los Beatles, hecha con HTML/CSS/JS (sin build) + **Supa
 - Cada acierto suma los puntos de su dificultad al total de la cuenta y al ranking "Contrarreloj".
 - El servidor valida el tiempo de la partida (`start_timeattack` / `timeattack_hit`) y guarda las mejores partidas.
 
+### Trivia Beatle
+- 10 preguntas con 4 alternativas; 20 s por pregunta (Fácil/Medio) o 15 s (Difícil/Beatles Buff). Teclas 1–4 o A–D.
+- 102 preguntas en `supabase/trivia_seed.sql` (25 por dificultad, 27 en Beatles Buff: fechas exactas, números de catálogo, datos de sesión).
+- Las respuestas viven solo en la base de datos; el navegador nunca las recibe antes de responder.
+- Para añadir preguntas: agrega filas al seed y ejecútalo en el SQL Editor de Supabase.
+
 ## Estructura
 
 ```

@@ -69,6 +69,18 @@ export async function timeAttackHit(runId, songId) {
   return data;
 }
 
+export async function startTrivia(mode) {
+  const { data, error } = await sb.rpc('start_trivia', { p_mode: mode });
+  if (error) throw error;
+  return data; // { run_id, questions: [{ id, question, options }] }
+}
+
+export async function answerTrivia(runId, pos, choice) {
+  const { data, error } = await sb.rpc('answer_trivia', { p_run_id: runId, p_pos: pos, p_choice: choice });
+  if (error) throw error;
+  return data; // { correct, answer, fact, points, run_points, run_correct }
+}
+
 export async function getTimeAttackRuns({ mode = null, duration = null, limit = 50 } = {}) {
   let q = sb
     .from('timeattack_runs')
@@ -87,7 +99,7 @@ export async function getTimeAttackRuns({ mode = null, duration = null, limit = 
 export async function getLeaderboard(column = 'points_total', limit = 50) {
   const { data, error } = await sb
     .from('profiles')
-    .select('id, username, avatar_url, favorite_album, points_total, points_facil, points_medio, points_dificil, points_buff, points_contrarreloj, best_contrarreloj, wins')
+    .select('id, username, avatar_url, favorite_album, points_total, points_facil, points_medio, points_dificil, points_buff, points_contrarreloj, best_contrarreloj, points_trivia, best_trivia, wins')
     .gt(column, 0)
     .order(column, { ascending: false })
     .order('created_at', { ascending: true })

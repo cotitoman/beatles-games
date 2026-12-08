@@ -130,3 +130,11 @@ grant select (id, user_id, mode, duration_s, hits, points, started_at) on public
 -- timeattack_hit(run_id, song_id): suma un acierto si no se acabó el tiempo (+10 s de margen),
 --   con ≥1 s entre aciertos y sin repetir canción; actualiza los puntos del perfil.
 -- (cuerpo completo en el historial de migraciones de Supabase)
+
+
+-- ============ Trivia (migraciones "trivia" y "trivia_seed") ============
+-- profiles: + points_trivia, best_trivia
+-- trivia_questions: banco de preguntas (sin acceso directo para anon/authenticated; ver trivia_seed.sql)
+-- trivia_runs: partidas de 10 preguntas (user_id null = partida sin cuenta, no suma puntos)
+-- start_trivia(mode) -> { run_id, questions[{id, question, options}] }   (sin respuestas)
+-- answer_trivia(run_id, pos, choice) -> { correct, answer, fact, points, run_points, run_correct }

@@ -483,6 +483,51 @@ kbd { font-family: var(--font-type); font-size: .72rem; padding: 1px 5px; border
 .ta-filter-sep { width: 2px; height: 28px; background: currentColor; opacity: .3; margin: 0 4px; }
 .ta-runs-title { margin-top: 36px; }
 
+/* ============ Trivia ============ */
+.stat-tv { background: #cdeee9; }
+.tv-banner { background: #fdfcf8; background-image: radial-gradient(var(--ink) 1px, transparent 1.2px); background-size: 14px 14px; color: var(--ink); margin-top: 14px; }
+.tv-banner strong { color: var(--red); }
+.tv-banner .ta-banner-clock, .tv-icon { font-family: var(--font-display); }
+.tv-icon { color: var(--red); }
+button.mode-card { font: inherit; text-align: left; cursor: pointer; }
+.tv-best { margin-top: 20px; }
+.tv-hud { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px; }
+.tv-count { font-variant-numeric: tabular-nums; }
+.tv-progress { display: grid; grid-template-columns: repeat(10, 1fr); gap: 6px; margin: 18px 0; }
+.tv-progress span { height: 12px; border-radius: 999px; border: 2px solid var(--ink); background: var(--card); }
+.tv-progress span.ok { background: var(--green); }
+.tv-progress span.ko { background: var(--red); }
+.tv-stage { min-height: 380px; }
+.tv-timer { position: relative; height: 26px; border: 3px solid var(--ink); border-radius: 999px; overflow: hidden; background: var(--paper); margin-bottom: 18px; }
+.tv-timer div { height: 100%; width: 100%; background: repeating-linear-gradient(45deg, var(--teal) 0 12px, var(--yellow) 12px 24px); transition: width .1s linear; }
+.tv-timer span { position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--font-display); font-size: .95rem; }
+.tv-timer.danger div { background: repeating-linear-gradient(45deg, var(--red) 0 12px, var(--orange) 12px 24px); }
+.tv-timer.danger span { animation: pulse .4s ease-in-out infinite alternate; }
+.tv-question { font-family: var(--font-groovy); font-weight: 400; font-size: clamp(1.4rem, 3.4vw, 2rem); margin: 0 0 20px; }
+.tv-options { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.tv-opt { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border: 3px solid var(--ink); border-radius: 14px; background: #fff; cursor: pointer; text-align: left; font-weight: 600; font-size: 1.02rem; box-shadow: 3px 3px 0 var(--ink); transition: transform .1s, background .15s; }
+.tv-opt:hover:not(:disabled) { transform: translate(-2px,-2px); box-shadow: 5px 5px 0 var(--ink); background: #fff7d6; }
+.tv-opt:disabled { cursor: default; }
+.tv-letter { flex: none; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--ink); color: var(--yellow); font-family: var(--font-display); }
+.tv-opt.picked { background: #fff1b8; }
+.tv-opt.right { background: #c8efb3; animation: pop .35s; }
+.tv-opt.right .tv-letter { background: #2f7a17; color: #fff; }
+.tv-opt.wrong { background: #ffd0d0; animation: shake .35s; }
+.tv-opt.wrong .tv-letter { background: var(--red); color: #fff; }
+.tv-opt.dim { opacity: .45; }
+.tv-after { margin-top: 18px; }
+.tv-verdict { font-family: var(--font-type); font-size: 1.2rem; display: flex; align-items: center; gap: 10px; margin: 0 0 8px; }
+.tv-verdict.good { color: #2f7a17; }
+.tv-verdict.bad { color: var(--red); }
+.tv-fact { background: rgba(246,192,38,.22); border-left: 5px solid var(--yellow); padding: 10px 14px; border-radius: 6px; margin: 0 0 16px; }
+.tv-small { font-size: 1.4rem !important; }
+.tv-review { padding-left: 22px; display: grid; gap: 10px; }
+.tv-review li { background: var(--card); color: var(--ink); border: 2px solid var(--ink); border-radius: 10px; padding: 10px 14px; }
+.tv-review li.ok { border-left: 8px solid var(--green); }
+.tv-review li.ko { border-left: 8px solid var(--red); }
+.tv-review p { margin: 0; }
+.tv-rq { font-weight: 700; margin-bottom: 4px !important; }
+
 /* ============ Responsive ============ */
 @media (max-width: 860px) {
   .topbar { flex-wrap: wrap; gap: 10px; }
@@ -501,6 +546,9 @@ kbd { font-family: var(--font-type); font-size: .72rem; padding: 1px 5px; border
   .fav-grid { grid-template-columns: 1fr; }
   .player { flex-direction: column; align-items: stretch; text-align: center; }
   .play-disc { align-self: center; }
+}
+@media (max-width: 640px) {
+  .tv-options { grid-template-columns: 1fr; }
 }
 @media (max-width: 480px) {
   .guess-form { flex-direction: column; }

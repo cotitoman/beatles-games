@@ -67,6 +67,14 @@ export async function renderHome(app) {
             <div class="mode-pills"><span class="pill">1 min</span><span class="pill">2 min</span><span class="pill">3 min</span></div>
           </div>
         </a>
+        <a class="game-card game-live era-beatlemania" href="#/jugar/trivia">
+          <div class="game-icon game-clock tv-icon" aria-hidden="true">?</div>
+          <div>
+            <h3>Trivia Beatle</h3>
+            <p>Preguntas con 4 alternativas sobre la historia de la banda. El modo Beatles Buff es solo para expertos.</p>
+            <div class="mode-pills">${Object.values(MODES).map((m) => `<span class="pill pill-${m.id}">${m.name}</span>`).join('')}</div>
+          </div>
+        </a>
         <div class="game-card game-soon era-cavern">
           <div class="game-icon" aria-hidden="true">${motif('guitar')}</div>
           <div><h3>Próximamente</h3><p>Nuevos modos en camino: letras, portadas, trivia… "It's getting better all the time".</p></div>

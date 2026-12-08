@@ -37,6 +37,11 @@ export async function renderGamePicker(app) {
         <span><strong>Contrarreloj</strong> — elige dificultad y tiempo total (1, 2 o 3 min) y adivina todas las canciones que puedas.</span>
         <span class="btn small">Jugar →</span>
       </a>
+      <a class="ta-banner tv-banner" href="#/jugar/trivia">
+        <span class="ta-banner-clock" aria-hidden="true">?</span>
+        <span><strong>Trivia Beatle</strong> — 10 preguntas con 4 alternativas, de lo básico a datos extremos para Beatles Buffs.</span>
+        <span class="btn small">Jugar →</span>
+      </a>
       ${state.session ? '' : '<p class="notice">Puedes jugar sin cuenta, pero para sumar puntos y aparecer en el ranking tienes que <strong>entrar</strong>.</p>'}
     </section>`;
 }

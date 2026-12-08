@@ -6,6 +6,7 @@ import { renderRanking } from './views/ranking.js';
 import { renderProfileEdit, renderPublicProfile } from './views/profile.js';
 import { renderDiscography } from './views/discography.js';
 import { renderTimeAttack } from './views/time-attack.js';
+import { renderTrivia } from './views/trivia.js';
 
 const app = $('#app');
 let cleanup = null;
@@ -15,6 +16,7 @@ const routes = [
   [/^\/jugar$/, () => renderGamePicker(app)],
   [/^\/jugar\/adivina(?:\/(\w+))?$/, (m) => renderGuessSong(app, m[1])],
   [/^\/jugar\/contrarreloj$/, () => renderTimeAttack(app)],
+  [/^\/jugar\/trivia$/, () => renderTrivia(app)],
   [/^\/ranking(?:\/(\w+))?$/, (m) => renderRanking(app, m[1])],
   [/^\/perfil$/, () => renderProfileEdit(app)],
   [/^\/u\/(.+)$/, (m) => renderPublicProfile(app, decodeURIComponent(m[1]))],
