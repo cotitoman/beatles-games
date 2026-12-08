@@ -69,9 +69,22 @@ export async function timeAttackHit(runId, songId) {
   return data;
 }
 
+// Preguntas ya vistas en este navegador (el servidor además recuerda las de cada cuenta),
+// para que no se repitan hasta haber pasado por todo el banco de esa dificultad.
+const SEEN_KEY = (mode) => `bg-trivia-seen-${mode}`;
+function readSeen(mode) {
+  try { return JSON.parse(localStorage.getItem(SEEN_KEY(mode))) || []; } catch { return []; }
+}
+
 export async function startTrivia(mode) {
-  const { data, error } = await sb.rpc('start_trivia', { p_mode: mode });
+  const seen = readSeen(mode);
+  const { data, error } = await sb.rpc('start_trivia', { p_mode: mode, p_seen: seen });
   if (error) throw error;
+  try {
+    const ids = data.questions.map((q) => q.id);
+    const next = seen.filter((id) => !ids.includes(id)).concat(ids).slice(-1500);
+    localStorage.setItem(SEEN_KEY(mode), JSON.stringify(next));
+  } catch { /* sin localStorage: el servidor sigue evitando repeticiones con cuenta */ }
   return data; // { run_id, questions: [{ id, question, options }] }
 }
 

@@ -24,7 +24,9 @@ Página de minijuegos de los Beatles, hecha con HTML/CSS/JS (sin build) + **Supa
 
 ### Trivia Beatle
 - 10 preguntas con 4 alternativas; 20 s por pregunta (Fácil/Medio) o 15 s (Difícil/Beatles Buff). Teclas 1–4 o A–D.
-- 102 preguntas en `supabase/trivia_seed.sql` (25 por dificultad, 27 en Beatles Buff: fechas exactas, números de catálogo, datos de sesión).
+- 474 preguntas (Fácil 120, Medio 119, Difícil 124, Beatles Buff 111: fechas exactas, números de catálogo, datos de sesión).
+- Las preguntas no se repiten: el servidor recuerda las que vio cada cuenta y el navegador las de quien juega sin cuenta; solo vuelven cuando ya se vio todo el banco de esa dificultad.
+- El banco de preguntas **no está en este repositorio** para no exponer las respuestas: vive solo en la base de datos (tabla `trivia_questions`, sin acceso público).
 - Las respuestas viven solo en la base de datos; el navegador nunca las recibe antes de responder.
 - Para añadir preguntas: agrega filas al seed y ejecútalo en el SQL Editor de Supabase.
 

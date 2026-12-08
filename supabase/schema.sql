@@ -134,7 +134,9 @@ grant select (id, user_id, mode, duration_s, hits, points, started_at) on public
 
 -- ============ Trivia (migraciones "trivia" y "trivia_seed") ============
 -- profiles: + points_trivia, best_trivia
--- trivia_questions: banco de preguntas (sin acceso directo para anon/authenticated; ver trivia_seed.sql)
+-- trivia_questions: banco de preguntas (sin acceso directo para anon/authenticated; el contenido no se publica en el repo)
 -- trivia_runs: partidas de 10 preguntas (user_id null = partida sin cuenta, no suma puntos)
--- start_trivia(mode) -> { run_id, questions[{id, question, options}] }   (sin respuestas)
+-- start_trivia(mode, seen bigint[] default '{}') -> { run_id, questions[{id, question, options}] }   (sin respuestas)
+--   (migración "trivia_no_repeat") elige primero preguntas nunca vistas: historial de trivia_runs de la cuenta
+--   + ids vistos que envía el navegador; si ya vio todas, las que vio hace más tiempo.
 -- answer_trivia(run_id, pos, choice) -> { correct, answer, fact, points, run_points, run_correct }

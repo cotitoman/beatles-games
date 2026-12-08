@@ -32,22 +32,6 @@ export async function renderHome(app) {
       <div class="hero-sub" aria-hidden="true">${motif('submarine')}</div>
     </section>
 
-    <section class="eras">
-      <h2 class="section-title"><span>Una banda, muchas épocas</span></h2>
-      <div class="era-track">
-        ${Object.values(ERAS).filter((e) => e.id !== 'singles').map((e) => `
-          <article class="era-card era-${e.id}">
-            <div class="era-motif" aria-hidden="true">${motif(e.motif)}</div>
-            <p class="era-years">${e.years}</p>
-            <h3>${e.name}</h3>
-            <p>${e.text}</p>
-            <div class="era-covers">
-              ${studio.filter((a) => a.era === e.id).map((a) => `<img src="${a.cover.replace('600x600', '200x200')}" alt="${esc(a.title)}" title="${esc(a.title)} (${a.year})" loading="lazy" />`).join('')}
-            </div>
-          </article>`).join('')}
-      </div>
-    </section>
-
     <section>
       <h2 class="section-title"><span>Juegos</span></h2>
       <div class="games-grid">
@@ -79,6 +63,22 @@ export async function renderHome(app) {
           <div class="game-icon" aria-hidden="true">${motif('guitar')}</div>
           <div><h3>Próximamente</h3><p>Nuevos modos en camino: letras, portadas, trivia… "It's getting better all the time".</p></div>
         </div>
+      </div>
+    </section>
+
+    <section class="eras">
+      <h2 class="section-title"><span>Una banda, muchas épocas</span></h2>
+      <div class="era-track">
+        ${Object.values(ERAS).filter((e) => e.id !== 'singles').map((e) => `
+          <article class="era-card era-${e.id}">
+            <div class="era-motif" aria-hidden="true">${motif(e.motif)}</div>
+            <p class="era-years">${e.years}</p>
+            <h3>${e.name}</h3>
+            <p>${e.text}</p>
+            <div class="era-covers">
+              ${studio.filter((a) => a.era === e.id).map((a) => `<img src="${a.cover.replace('600x600', '200x200')}" alt="${esc(a.title)}" title="${esc(a.title)} (${a.year})" loading="lazy" />`).join('')}
+            </div>
+          </article>`).join('')}
       </div>
     </section>
 
