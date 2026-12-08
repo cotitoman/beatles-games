@@ -76,6 +76,30 @@ function readSeen(mode) {
   try { return JSON.parse(localStorage.getItem(SEEN_KEY(mode))) || []; } catch { return []; }
 }
 
+// Completa la letra: la Edge Function "lyrics" trae la letra de LRCLIB y oculta palabras.
+const LY_SEEN_KEY = (mode) => `bg-lyrics-seen-${mode}`;
+export async function startLyrics(mode, timed) {
+  let seen = [];
+  try { seen = JSON.parse(localStorage.getItem(LY_SEEN_KEY(mode))) || []; } catch { /* nada */ }
+  const { data, error } = await sb.functions.invoke('lyrics', { body: { mode, timed, seen } });
+  if (error) {
+    let msg = error.message;
+    try { msg = (await error.context.json()).error || msg; } catch { /* sin cuerpo */ }
+    throw new Error(msg);
+  }
+  try {
+    const next = seen.filter((id) => id !== data.song.id).concat(data.song.id).slice(-150);
+    localStorage.setItem(LY_SEEN_KEY(mode), JSON.stringify(next));
+  } catch { /* nada */ }
+  return data; // { run_id, song, lines, blanks, timed, time_limit }
+}
+
+export async function answerLyrics(runId, answers) {
+  const { data, error } = await sb.rpc('answer_lyrics', { p_run_id: runId, p_answers: answers });
+  if (error) throw error;
+  return data; // { results[], solution[], correct, total, points, late, perfect }
+}
+
 export async function startTrivia(mode) {
   const seen = readSeen(mode);
   const { data, error } = await sb.rpc('start_trivia', { p_mode: mode, p_seen: seen });
@@ -112,7 +136,7 @@ export async function getTimeAttackRuns({ mode = null, duration = null, limit = 
 export async function getLeaderboard(column = 'points_total', limit = 50) {
   const { data, error } = await sb
     .from('profiles')
-    .select('id, username, avatar_url, favorite_album, points_total, points_facil, points_medio, points_dificil, points_buff, points_contrarreloj, best_contrarreloj, points_trivia, best_trivia, wins')
+    .select('id, username, avatar_url, favorite_album, points_total, points_facil, points_medio, points_dificil, points_buff, points_contrarreloj, best_contrarreloj, points_trivia, best_trivia, points_letras, best_letras, wins')
     .gt(column, 0)
     .order(column, { ascending: false })
     .order('created_at', { ascending: true })

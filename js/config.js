@@ -26,5 +26,17 @@ export const TRIVIA = {
   },
 };
 
+// Completa la letra (los valores reales se aplican en el servidor; aquí solo se muestran)
+export const LYRICS = {
+  seconds: { facil: 45, medio: 60, dificil: 90, buff: 150 },
+  perBlank: { facil: 3, medio: 5, dificil: 6, buff: 8 },
+  hides: {
+    facil: '3 palabras de 4 versos, con la primera letra y el largo como pista.',
+    medio: '6 palabras de 4 versos, solo con el largo como pista.',
+    dificil: '2 versos completos de 5, sin pistas.',
+    buff: '4 versos completos de 6, sin pistas. Extremo.',
+  },
+};
+
 export const MAX_ATTEMPTS = 3;
 export const REVEAL_SECONDS = 5;

@@ -8,6 +8,7 @@ const TABS = [
   ...Object.values(MODES).map((m) => ({ id: m.id, name: m.name, col: `points_${m.id}`, era: m.era })),
   { id: 'contrarreloj', name: '⏱ Contrarreloj', col: 'points_contrarreloj', era: 'studio' },
   { id: 'trivia', name: '? Trivia', col: 'points_trivia', era: 'beatlemania' },
+  { id: 'letras', name: '✎ Letras', col: 'points_letras', best: 'best_letras', era: 'psychedelic' },
 ];
 
 export async function renderRanking(app, tabId = 'general') {
@@ -38,7 +39,7 @@ export async function renderRanking(app, tabId = 'general') {
   const body = document.getElementById('rank-body');
   if (!body) return;
   if (!rows.length) {
-    const playHref = tab.id === 'contrarreloj' ? '#/jugar/contrarreloj' : tab.id === 'trivia' ? '#/jugar/trivia' : `#/jugar/adivina/${tab.id === 'general' ? 'facil' : tab.id}`;
+    const playHref = tab.id === 'contrarreloj' ? '#/jugar/contrarreloj' : tab.id === 'trivia' ? '#/jugar/trivia' : tab.id === 'letras' ? '#/jugar/letras' : `#/jugar/adivina/${tab.id === 'general' ? 'facil' : tab.id}`;
     body.innerHTML = `<p class="center muted">Nadie ha sumado puntos aquí todavía. <a class="link" href="${playHref}">¡Juega y sé el primero!</a></p>`;
     return;
   }
@@ -54,13 +55,13 @@ export async function renderRanking(app, tabId = 'general') {
         </a>` : '').join('')}
     </div>` : ''}
     <table class="rank-table">
-      <thead><tr><th>#</th><th>Jugador</th><th class="num">${tab.id === 'contrarreloj' || tab.id === 'trivia' ? 'Mejor partida' : 'Aciertos'}</th><th class="num">Puntos</th></tr></thead>
+      <thead><tr><th>#</th><th>Jugador</th><th class="num">${tab.id === 'letras' ? 'Mejor ronda' : tab.id === 'contrarreloj' || tab.id === 'trivia' ? 'Mejor partida' : 'Aciertos'}</th><th class="num">Puntos</th></tr></thead>
       <tbody>
         ${rows.map((r, i) => `
           <tr class="${r.id === me ? 'me-row' : ''}">
             <td><span class="rank-pos pos-${i + 1}">${i + 1}</span></td>
             <td><a class="rank-user" href="#/u/${encodeURIComponent(r.username)}">${avatar(r, 34)}<span>${esc(r.username)}</span></a></td>
-            <td class="num">${tab.id === 'contrarreloj' ? r.best_contrarreloj : tab.id === 'trivia' ? r.best_trivia : r.wins}</td>
+            <td class="num">${tab.id === 'contrarreloj' ? r.best_contrarreloj : tab.id === 'trivia' ? r.best_trivia : tab.id === 'letras' ? r.best_letras : r.wins}</td>
             <td class="num"><strong>${r[tab.col]}</strong></td>
           </tr>`).join('')}
       </tbody>

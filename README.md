@@ -28,7 +28,18 @@ Página de minijuegos de los Beatles, hecha con HTML/CSS/JS (sin build) + **Supa
 - Las preguntas no se repiten: el servidor recuerda las que vio cada cuenta y el navegador las de quien juega sin cuenta; solo vuelven cuando ya se vio todo el banco de esa dificultad.
 - El banco de preguntas **no está en este repositorio** para no exponer las respuestas: vive solo en la base de datos (tabla `trivia_questions`, sin acceso público).
 - Las respuestas viven solo en la base de datos; el navegador nunca las recibe antes de responder.
-- Para añadir preguntas: agrega filas al seed y ejecútalo en el SQL Editor de Supabase.
+
+### Completa la letra
+| Modo | Qué se oculta | Pista | Tiempo (modo con reloj) | Puntos por palabra |
+|---|---|---|---|---|
+| Fácil | 3 palabras de 4 versos | primera letra + largo | 45 s | 3 |
+| Medio | 6 palabras de 4 versos | largo | 60 s | 5 |
+| Difícil | 2 versos completos de 5 | ninguna | 90 s | 6 |
+| Beatles Buff | 4 versos completos de 6 | ninguna | 150 s | 8 |
+
+- Modo **sin tiempo** o **con tiempo** (×1,5 puntos; si se acaba el reloj se corrige lo escrito). Completar todo da +50%.
+- La Edge Function `lyrics` (`supabase/functions/lyrics`) pide la letra en el momento a [LRCLIB](https://lrclib.net), elige el fragmento y las palabras ocultas y solo guarda esas palabras en `lyrics_runs`. La página no almacena letras.
+- `answer_lyrics` corrige en el servidor (sin importar mayúsculas ni signos; se acepta un error de tipeo en palabras de 5+ letras).
 
 ## Estructura
 

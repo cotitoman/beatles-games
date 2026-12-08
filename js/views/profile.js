@@ -12,6 +12,8 @@ function statsBlock(p) {
     <div class="stat stat-ta"><span>Mejor partida ⏱</span><strong>${p.best_contrarreloj ?? 0}</strong></div>
     <div class="stat stat-tv"><span>Trivia</span><strong>${p.points_trivia ?? 0}</strong></div>
     <div class="stat stat-tv"><span>Mejor trivia</span><strong>${p.best_trivia ?? 0}</strong></div>
+    <div class="stat stat-ly"><span>Letras</span><strong>${p.points_letras ?? 0}</strong></div>
+    <div class="stat stat-ly"><span>Mejor ronda ✎</span><strong>${p.best_letras ?? 0}</strong></div>
     <div class="stat"><span>Aciertos</span><strong>${p.wins}</strong></div>
   </div>`;
 }

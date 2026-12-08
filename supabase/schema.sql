@@ -139,4 +139,11 @@ grant select (id, user_id, mode, duration_s, hits, points, started_at) on public
 -- start_trivia(mode, seen bigint[] default '{}') -> { run_id, questions[{id, question, options}] }   (sin respuestas)
 --   (migración "trivia_no_repeat") elige primero preguntas nunca vistas: historial de trivia_runs de la cuenta
 --   + ids vistos que envía el navegador; si ya vio todas, las que vio hace más tiempo.
+-- ============ Completa la letra (migración "letras") ============
+-- profiles: + points_letras, best_letras ; extensión fuzzystrmatch (levenshtein)
+-- lyrics_runs: una ronda = palabras ocultas (answers) de un fragmento; sin acceso directo para anon/authenticated
+--   (las crea la Edge Function "lyrics" con la service role; ver supabase/functions/lyrics/index.ts)
+-- answer_lyrics(run_id, answers text[]) -> { results[], solution[], correct, total, points, late, perfect }
+--   puntos por palabra: facil 3, medio 5, dificil 6, buff 8; +50% si todo correcto; ×1,5 con reloj (0 si llega tarde)
+--
 -- answer_trivia(run_id, pos, choice) -> { correct, answer, fact, points, run_points, run_correct }

@@ -59,9 +59,17 @@ export async function renderHome(app) {
             <div class="mode-pills">${Object.values(MODES).map((m) => `<span class="pill pill-${m.id}">${m.name}</span>`).join('')}</div>
           </div>
         </a>
+        <a class="game-card game-live era-psychedelic" href="#/jugar/letras">
+          <div class="game-icon game-clock tv-icon" aria-hidden="true">✎</div>
+          <div>
+            <h3>Completa la letra</h3>
+            <p>Rellena las palabras que faltan en un fragmento. Desde 3 palabras con pistas hasta versos enteros de memoria, con o sin reloj.</p>
+            <div class="mode-pills"><span class="pill">∞ Sin tiempo</span><span class="pill">⏱ Con tiempo ×1,5</span></div>
+          </div>
+        </a>
         <div class="game-card game-soon era-cavern">
           <div class="game-icon" aria-hidden="true">${motif('guitar')}</div>
-          <div><h3>Próximamente</h3><p>Nuevos modos en camino: letras, portadas, trivia… "It's getting better all the time".</p></div>
+          <div><h3>Próximamente</h3><p>Nuevos juegos en camino: portadas, fotos, discos… "It's getting better all the time".</p></div>
         </div>
       </div>
     </section>
