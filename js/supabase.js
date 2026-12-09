@@ -194,3 +194,51 @@ export async function uploadAvatar(file) {
   const { data } = sb.storage.from('avatars').getPublicUrl(path);
   return data.publicUrl;
 }
+
+// ============ Amigos y chat ============
+async function rpc(name, args) {
+  const { data, error } = await sb.rpc(name, args);
+  if (error) throw error;
+  return data;
+}
+export const getSocial = () => rpc('get_social');                 // { friends, incoming, outgoing, chats }
+export const getSocialCounts = () => rpc('social_counts');        // { requests, chat_requests, unread }
+export const friendStatus = (a, b) => rpc('friend_status', { p_a: a, p_b: b }); // 'pending' | 'accepted' | null
+export const sendFriendRequest = (userId) => rpc('send_friend_request', { p_user: userId });
+export const respondFriendRequest = (id, accept) => rpc('respond_friend_request', { p_id: id, p_accept: accept });
+export const removeFriend = (userId) => rpc('remove_friend', { p_user: userId });
+export const sendMessage = (userId, body) => rpc('send_message', { p_user: userId, p_body: body });
+export const respondChat = (convId, accept) => rpc('respond_chat', { p_conv: convId, p_accept: accept });
+export const markChatRead = (convId) => rpc('mark_chat_read', { p_conv: convId });
+
+export async function getFriendship(otherId) {
+  const { data, error } = await sb.from('friendships').select('*')
+    .or(`and(requester.eq.${otherId},addressee.eq.${state.session.user.id}),and(requester.eq.${state.session.user.id},addressee.eq.${otherId})`)
+    .maybeSingle();
+  if (error) throw error;
+  return data;
+}
+
+export async function getConversationWith(otherId) {
+  const me = state.session.user.id;
+  const [a, b] = me < otherId ? [me, otherId] : [otherId, me];
+  const { data, error } = await sb.from('conversations').select('*').eq('user_a', a).eq('user_b', b).maybeSingle();
+  if (error) throw error;
+  return data;
+}
+
+export async function getMessages(convId, afterId = 0) {
+  const { data, error } = await sb.from('messages').select('id, sender, body, created_at')
+    .eq('conversation_id', convId).gt('id', afterId).order('id', { ascending: false }).limit(200);
+  if (error) throw error;
+  return data.reverse();
+}
+
+// Mensajes nuevos en tiempo real (con RLS: solo llegan los de mis chats)
+export function subscribeMessages(convId, onMessage) {
+  const ch = sb.channel(`chat-${convId}`)
+    .on('postgres_changes', { event: 'INSERT', schema: 'public', table: 'messages', filter: `conversation_id=eq.${convId}` },
+      (payload) => onMessage(payload.new))
+    .subscribe();
+  return () => sb.removeChannel(ch);
+}

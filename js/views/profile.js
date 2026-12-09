@@ -1,5 +1,6 @@
 import { loadCatalog } from '../catalog.js';
-import { state, updateProfile, uploadAvatar, getProfileByName } from '../supabase.js';
+import { state, updateProfile, uploadAvatar, getProfileByName, getFriendship, sendFriendRequest, respondFriendRequest, removeFriend } from '../supabase.js';
+import { refreshSocialBadge } from '../social-badge.js';
 import { MODES } from '../config.js';
 import { $, $$, esc, toast, avatar } from '../ui.js';
 import { openAuth } from '../app.js';
@@ -48,11 +49,45 @@ export async function renderPublicProfile(app, username) {
       <div class="profile-head">
         ${avatar(p, 120)}
         <div><h1>${esc(p.username)}</h1><p class="muted">Miembro desde ${new Date(p.created_at).toLocaleDateString('es')}</p></div>
-        ${state.session?.user?.id === p.id ? '<a class="btn-ghost" href="#/perfil">Editar perfil</a>' : ''}
+        ${state.session?.user?.id === p.id ? '<a class="btn-ghost" href="#/perfil">Editar perfil</a>' : '<div class="profile-social" id="profile-social"></div>'}
       </div>
       ${favBlock(p, cat)}
       ${statsBlock(p)}
     </section>`;
+  if (state.session?.user?.id !== p.id) renderSocialButtons(p);
+}
+
+// Botones de amistad y chat en el perfil de otra persona
+async function renderSocialButtons(p) {
+  const box = $('#profile-social');
+  if (!box) return;
+  if (!state.session) {
+    box.innerHTML = '<button class="btn small" id="ps-login">+ Añadir amigo</button>';
+    $('#ps-login').onclick = () => openAuth();
+    return;
+  }
+  const me = state.session.user.id;
+  let f = null;
+  try { f = await getFriendship(p.id); } catch { /* sin datos: se muestra como no amigos */ }
+  const chat = `<a class="btn-ghost small" href="#/chat/${encodeURIComponent(p.username)}">💬 Mensaje</a>`;
+  if (f?.status === 'accepted') {
+    box.innerHTML = `<span class="pill pill-ok">✓ Amigos</span>${chat}`;
+  } else if (f?.status === 'pending' && f.requester === me) {
+    box.innerHTML = `<span class="pill">⏳ Solicitud enviada</span><button class="link small" id="ps-cancel">Cancelar</button>${chat}`;
+  } else if (f?.status === 'pending') {
+    box.innerHTML = `<button class="btn small" id="ps-accept">✓ Aceptar solicitud</button><button class="btn-ghost small" id="ps-reject">Rechazar</button>${chat}`;
+  } else {
+    box.innerHTML = `<button class="btn small" id="ps-add">+ Añadir amigo</button>${chat}`;
+  }
+  const run = async (promise, msg) => {
+    try { await promise; toast(msg, 'ok'); } catch (err) { toast(err.message, 'error'); }
+    refreshSocialBadge();
+    renderSocialButtons(p);
+  };
+  $('#ps-add')?.addEventListener('click', () => run(sendFriendRequest(p.id), `Solicitud enviada a ${p.username}.`));
+  $('#ps-cancel')?.addEventListener('click', () => run(removeFriend(p.id), 'Solicitud cancelada.'));
+  $('#ps-accept')?.addEventListener('click', () => run(respondFriendRequest(f.id, true), `¡Ahora eres amigo de ${p.username}!`));
+  $('#ps-reject')?.addEventListener('click', () => run(respondFriendRequest(f.id, false), 'Solicitud rechazada.'));
 }
 
 export async function renderProfileEdit(app) {

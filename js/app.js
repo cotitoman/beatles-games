@@ -9,6 +9,8 @@ import { renderTimeAttack } from './views/time-attack.js';
 import { renderTrivia } from './views/trivia.js';
 import { renderLyrics } from './views/lyrics.js';
 import { renderLyricsGuess } from './views/lyrics-guess.js';
+import { renderFriends, renderChat } from './views/friends.js';
+import { startSocialBadge, refreshSocialBadge } from './social-badge.js';
 
 const app = $('#app');
 let cleanup = null;
@@ -25,13 +27,15 @@ const routes = [
   [/^\/perfil$/, () => renderProfileEdit(app)],
   [/^\/u\/(.+)$/, (m) => renderPublicProfile(app, decodeURIComponent(m[1]))],
   [/^\/discografia$/, () => renderDiscography(app)],
+  [/^\/amigos$/, () => renderFriends(app)],
+  [/^\/chat\/(.+)$/, (m) => renderChat(app, decodeURIComponent(m[1]))],
 ];
 
 async function router() {
   const path = (location.hash.replace(/^#/, '') || '/').split('?')[0];
   if (typeof cleanup === 'function') cleanup();
   cleanup = null;
-  const top = path.split('/')[1] || 'home';
+  const top = { chat: 'amigos' }[path.split('/')[1]] || path.split('/')[1] || 'home';
   $$('#nav a').forEach((a) => a.classList.toggle('active', a.dataset.route === top));
   for (const [re, fn] of routes) {
     const m = path.match(re);
@@ -118,10 +122,12 @@ async function boot() {
   renderSession();
   onAuthChange(() => {
     renderSession();
+    refreshSocialBadge();
     const path = location.hash.replace(/^#/, '');
-    if (path === '/perfil') router();
+    if (path === '/perfil' || path === '/amigos' || path.startsWith('/chat/')) router();
   });
   window.addEventListener('hashchange', router);
+  startSocialBadge();
   router();
 }
 

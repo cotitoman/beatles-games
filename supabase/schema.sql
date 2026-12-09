@@ -154,3 +154,12 @@ grant select (id, user_id, mode, duration_s, hits, points, started_at) on public
 --   × 1 / 0,6 / 0,3 según el intento; ×1,5 con reloj
 --
 -- answer_trivia(run_id, pos, choice) -> { correct, answer, fact, points, run_points, run_correct }
+
+-- ============ Amigos y chat (migración "amigos_chat") ============
+-- friendships(requester, addressee, status pending|accepted) · un par único sin importar el orden
+-- conversations(user_a < user_b, status pending|accepted|declined, requested_by, read_a, read_b)
+-- messages(conversation_id, sender, body 1..500) · en la publicación supabase_realtime
+-- RLS: solo lectura para los participantes; escrituras únicamente vía RPC:
+--   send_friend_request(user) · respond_friend_request(id, accept) · remove_friend(user)
+--   send_message(user, body): entre amigos directo; si no, crea solicitud de chat (máx. 3 mensajes)
+--   respond_chat(conv, accept) · mark_chat_read(conv) · get_social() · social_counts() · friend_status(a, b)

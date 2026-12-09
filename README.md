@@ -52,6 +52,11 @@ Página de minijuegos de los Beatles, hecha con HTML/CSS/JS (sin build) + **Supa
 - El título se tapa con ▬▬▬ en la letra. 3 intentos: cada fallo revela un verso más y el acierto vale 100% / 60% / 30%. Con reloj ×1,5.
 - Misma Edge Function `lyrics` con `game: 'guess'`; la canción correcta y los versos de pista quedan en `lyrics_runs` (kind `guess`) y la RPC `guess_lyrics` corrige cada intento. El navegador no sabe la canción hasta que termina la ronda.
 
+### Amigos y chat
+- **Amistades**: se envía una solicitud (desde la página Amigos por nombre de usuario o desde un perfil) y la otra persona la acepta o rechaza. Si ambos se envían solicitud, se aceptan solas.
+- **Chat**: entre amigos es directo. A alguien que no es tu amigo, tu primer mensaje le llega como **solicitud de chat** (máx. 3 mensajes hasta que acepte); puede aceptarla o rechazarla. Hacerse amigos acepta el chat automáticamente.
+- El menú muestra **Amigos** con un aviso de solicitudes y mensajes sin leer. Los mensajes llegan en tiempo real (Supabase Realtime) con respaldo de consulta cada 6 s.
+- Tablas `friendships`, `conversations`, `messages` con RLS (solo los participantes pueden leer); toda escritura pasa por las RPC `send_friend_request`, `respond_friend_request`, `remove_friend`, `send_message`, `respond_chat`, `mark_chat_read`, `get_social`, `social_counts`.
 ## Estructura
 
 ```
