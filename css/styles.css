@@ -650,3 +650,24 @@ input.ly-blank.ko { background: #ffd0d0; border-bottom-color: var(--red); text-d
   .chat-log { height: 55vh; }
   .msg { max-width: 88%; }
 }
+/* Ranking en pantallas angostas (iPhone): que siempre se vean los puntos */
+.rank-sub { display: none; }
+@media (max-width: 560px) {
+  .ranking { padding: 18px 12px; border-radius: 18px; }
+  .ranking .panel { padding: 10px 8px; }
+  .rank-table { table-layout: fixed; font-size: .92rem; }
+  .rank-table th, .rank-table td { padding: 8px 4px; }
+  .rank-table th { font-size: .72rem; line-height: 1.2; vertical-align: bottom; }
+  .rank-table th:first-child { width: 34px; }
+  .rank-table th.num { width: 54px; }
+  .rank-table .col-mode { display: none; }
+  .rank-pos { width: 28px; height: 28px; font-size: .85rem; }
+  .rank-user { gap: 6px; max-width: 100%; min-width: 0; }
+  .rank-user .avatar { width: 26px !important; height: 26px !important; font-size: 11px !important; flex: none; }
+  .rank-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .rank-sub { display: block; font-weight: 400; font-size: .72rem; color: var(--muted); overflow: hidden; text-overflow: ellipsis; }
+}
+@media (max-width: 360px) {
+  .rank-user .avatar { display: none; }
+  .rank-table th:first-child { width: 30px; }
+}

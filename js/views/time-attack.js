@@ -339,12 +339,12 @@ const DUR_LABEL = (d) => `${d / 60} min`;
 
 export function runsTable(runs) {
   return `<table class="rank-table">
-    <thead><tr><th>#</th><th>Jugador</th><th>Modo</th><th class="num">Aciertos</th><th class="num">Puntos</th></tr></thead>
+    <thead><tr><th>#</th><th>Jugador</th><th class="col-mode">Modo</th><th class="num">Aciertos</th><th class="num">Puntos</th></tr></thead>
     <tbody>${runs.map((r, i) => `
       <tr>
         <td><span class="rank-pos pos-${i + 1}">${i + 1}</span></td>
-        <td><a class="rank-user" href="#/u/${encodeURIComponent(r.profiles?.username || '')}">${avatar(r.profiles, 34)}<span>${esc(r.profiles?.username || '—')}</span></a></td>
-        <td><span class="pill pill-${r.mode}">${MODES[r.mode].name}</span> <span class="muted small">${DUR_LABEL(r.duration_s)}</span></td>
+        <td><a class="rank-user" href="#/u/${encodeURIComponent(r.profiles?.username || '')}">${avatar(r.profiles, 34)}<span class="rank-name">${esc(r.profiles?.username || '—')}<small class="rank-sub">${MODES[r.mode].name} · ${DUR_LABEL(r.duration_s)}</small></span></a></td>
+        <td class="col-mode"><span class="pill pill-${r.mode}">${MODES[r.mode].name}</span> <span class="muted small">${DUR_LABEL(r.duration_s)}</span></td>
         <td class="num">${r.hits}</td>
         <td class="num"><strong>${r.points}</strong></td>
       </tr>`).join('')}</tbody>
