@@ -2,6 +2,8 @@
 // La letra se pide en el momento a LRCLIB (lrclib.net); la página nunca la guarda.
 // Aquí se eligen las palabras ocultas y solo esas se guardan en lyrics_runs para corregir
 // en el servidor (RPC answer_lyrics), así que el navegador nunca recibe las respuestas.
+// Con game: 'guess' prepara "Adivina por la letra": versos con el título tapado; la canción
+// y los versos de pista extra quedan en lyrics_runs y se corrigen con la RPC guess_lyrics.
 import { createClient } from 'npm:@supabase/supabase-js@2';
 
 const CATALOG_URL = 'https://cotitoman.github.io/beatles-games/data/catalog.json';
@@ -115,11 +117,49 @@ function buildRound(lines: string[], mode: string) {
   return { lines: out, answers };
 }
 
+// "Adivina por la letra": versos iniciales, segundos de límite y si se evita el estribillo con el título
+const GUESS: Record<string, { lines: number; time: number; avoidTitle: boolean }> = {
+  facil: { lines: 4, time: 30, avoidTitle: false },
+  medio: { lines: 2, time: 30, avoidTitle: false },
+  dificil: { lines: 1, time: 25, avoidTitle: true },
+  buff: { lines: 1, time: 20, avoidTitle: true },
+};
+const EXTRA = 2; // versos que se revelan con cada fallo
+const MASK = '▬▬▬';
+
+const escRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+function titleRes(title: string): RegExp[] {
+  const base = title.replace(/\(.*?\)/g, '').split('/')[0].replace(/[!?.,]/g, '').trim();
+  const variants = new Set([base, base.replace(/^the\s+/i, '')]);
+  return [...variants].filter((v) => v.length >= 3)
+    .map((v) => new RegExp(`\\b${v.split(/\s+/).map(escRe).join("[\\s,'!?.-]+")}\\b`, 'gi'));
+}
+const hasTitle = (line: string, res: RegExp[]) => res.some((re) => { re.lastIndex = 0; return re.test(line); });
+const maskTitle = (line: string, res: RegExp[]) => res.reduce((l, re) => l.replace(re, MASK), line);
+
+function buildGuess(lines: string[], song: Song, mode: string) {
+  const rule = GUESS[mode];
+  const res = titleRes(song.title);
+  const need = rule.lines + EXTRA;
+  const starts = shuffle([...Array(Math.max(0, lines.length - need + 1)).keys()]);
+  const score = (s: number) => {
+    const w = lines.slice(s, s + need);
+    let bad = 0;
+    if (new Set(w.map((l) => l.toLowerCase())).size !== w.length) bad += 1;
+    if (rule.avoidTitle && w.slice(0, rule.lines).some((l) => hasTitle(l, res))) bad += 2;
+    return bad;
+  };
+  const start = starts.reduce((best, s) => (score(s) < score(best) ? s : best), starts[0] ?? 0);
+  const frag = lines.slice(start, start + need).map((l) => maskTitle(l, res));
+  return { shown: frag.slice(0, rule.lines), extra: frag.slice(rule.lines) };
+}
+
 Deno.serve(async (req) => {
   if (req.method === 'OPTIONS') return new Response('ok', { headers: cors });
   try {
-    const { mode, timed, seen } = await req.json();
+    const { mode, timed, seen, game } = await req.json();
     if (!RULES[mode]) return json({ error: 'Modo inválido' }, 400);
+    const guess = game === 'guess';
 
     let uid: string | null = null;
     const token = (req.headers.get('Authorization') || '').replace(/^Bearer\s+/i, '');
@@ -129,7 +169,7 @@ Deno.serve(async (req) => {
     }
     if (uid) {
       const { data: recent } = await admin.from('lyrics_runs').select('id')
-        .eq('user_id', uid).gt('started_at', new Date(Date.now() - 3000).toISOString()).limit(1);
+        .eq('user_id', uid).gt('started_at', new Date(Date.now() - 2000).toISOString()).limit(1);
       if (recent?.length) return json({ error: 'Demasiado rápido' }, 429);
     }
 
@@ -141,6 +181,19 @@ Deno.serve(async (req) => {
 
     for (const song of cands.slice(0, 8)) {
       const lines = await getLines(song);
+      if (guess) {
+        if (!lines || lines.length < GUESS[mode].lines + EXTRA + 2) continue;
+        const g = buildGuess(lines, song, mode);
+        const key = norm(song.title.split('/')[0]);
+        const accept = cat.songs.filter((s) => s.id !== song.id && norm(s.title.split('/')[0]) === key).map((s) => s.id);
+        const time = GUESS[mode].time;
+        const { data: run, error } = await admin.from('lyrics_runs').insert({
+          user_id: uid, kind: 'guess', mode, timed: !!timed, time_limit: timed ? time : null, song_id: song.id,
+          answers: g.extra, accept_ids: accept,
+        }).select('id').single();
+        if (error) throw error;
+        return json({ run_id: run.id, mode, timed: !!timed, time_limit: timed ? time : null, lines: g.shown, attempts: 3 });
+      }
       if (!lines || lines.length < RULES[mode].lines + 2) continue;
       const round = buildRound(lines, mode);
       if (!round.answers.length) continue;

@@ -38,5 +38,17 @@ export const LYRICS = {
   },
 };
 
+// Adivina por la letra (los valores reales se aplican en el servidor; aquí solo se muestran)
+export const LYRICS_GUESS = {
+  seconds: { facil: 30, medio: 30, dificil: 25, buff: 20 },
+  points: { facil: 10, medio: 25, dificil: 50, buff: 100 },
+  shows: {
+    facil: '4 versos de canciones muy conocidas.',
+    medio: '2 versos de éxitos y clásicos.',
+    dificil: '1 verso, lejos del estribillo.',
+    buff: '1 verso de una rareza, lejos del estribillo. Extremo.',
+  },
+};
+
 export const MAX_ATTEMPTS = 3;
 export const REVEAL_SECONDS = 5;

@@ -8,6 +8,7 @@ import { renderDiscography } from './views/discography.js';
 import { renderTimeAttack } from './views/time-attack.js';
 import { renderTrivia } from './views/trivia.js';
 import { renderLyrics } from './views/lyrics.js';
+import { renderLyricsGuess } from './views/lyrics-guess.js';
 
 const app = $('#app');
 let cleanup = null;
@@ -19,6 +20,7 @@ const routes = [
   [/^\/jugar\/contrarreloj$/, () => renderTimeAttack(app)],
   [/^\/jugar\/trivia$/, () => renderTrivia(app)],
   [/^\/jugar\/letras$/, () => renderLyrics(app)],
+  [/^\/jugar\/adivina-letra$/, () => renderLyricsGuess(app)],
   [/^\/ranking(?:\/(\w+))?$/, (m) => renderRanking(app, m[1])],
   [/^\/perfil$/, () => renderProfileEdit(app)],
   [/^\/u\/(.+)$/, (m) => renderPublicProfile(app, decodeURIComponent(m[1]))],

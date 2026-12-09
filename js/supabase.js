@@ -100,6 +100,35 @@ export async function answerLyrics(runId, answers) {
   return data; // { results[], solution[], correct, total, points, late, perfect }
 }
 
+// Adivina por la letra: misma Edge Function con game 'guess'. La canción no llega al navegador
+// hasta que termina la ronda (RPC guess_lyrics).
+const LG_SEEN_KEY = (mode) => `bg-lguess-seen-${mode}`;
+function readLgSeen(mode) {
+  try { return JSON.parse(localStorage.getItem(LG_SEEN_KEY(mode))) || []; } catch { return []; }
+}
+export async function startLyricsGuess(mode, timed) {
+  const { data, error } = await sb.functions.invoke('lyrics', { body: { mode, timed, seen: readLgSeen(mode), game: 'guess' } });
+  if (error) {
+    let msg = error.message;
+    try { msg = (await error.context.json()).error || msg; } catch { /* sin cuerpo */ }
+    throw new Error(msg);
+  }
+  return data; // { run_id, lines, attempts, timed, time_limit }
+}
+
+// songId: id del catálogo de lo que escribió el jugador (-1 si no es ninguna canción, null = rendirse)
+export async function guessLyrics(runId, songId, mode) {
+  const { data, error } = await sb.rpc('guess_lyrics', { p_run_id: runId, p_song_id: songId });
+  if (error) throw error;
+  if (data.done && data.song_id) {
+    try {
+      const next = readLgSeen(mode).filter((id) => id !== data.song_id).concat(data.song_id).slice(-150);
+      localStorage.setItem(LG_SEEN_KEY(mode), JSON.stringify(next));
+    } catch { /* nada */ }
+  }
+  return data; // { correct, done, points, attempts, late, next_line, song_id }
+}
+
 export async function startTrivia(mode) {
   const seen = readSeen(mode);
   const { data, error } = await sb.rpc('start_trivia', { p_mode: mode, p_seen: seen });
@@ -136,7 +165,7 @@ export async function getTimeAttackRuns({ mode = null, duration = null, limit = 
 export async function getLeaderboard(column = 'points_total', limit = 50) {
   const { data, error } = await sb
     .from('profiles')
-    .select('id, username, avatar_url, favorite_album, points_total, points_facil, points_medio, points_dificil, points_buff, points_contrarreloj, best_contrarreloj, points_trivia, best_trivia, points_letras, best_letras, wins')
+    .select('id, username, avatar_url, favorite_album, points_total, points_facil, points_medio, points_dificil, points_buff, points_contrarreloj, best_contrarreloj, points_trivia, best_trivia, points_letras, best_letras, points_lguess, hits_lguess, wins')
     .gt(column, 0)
     .order(column, { ascending: false })
     .order('created_at', { ascending: true })

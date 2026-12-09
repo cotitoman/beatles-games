@@ -67,6 +67,14 @@ export async function renderHome(app) {
             <div class="mode-pills"><span class="pill">∞ Sin tiempo</span><span class="pill">⏱ Con tiempo ×1,5</span></div>
           </div>
         </a>
+        <a class="game-card game-live era-late" href="#/jugar/adivina-letra">
+          <div class="game-icon game-clock tv-icon" aria-hidden="true">❝</div>
+          <div>
+            <h3>Adivina por la letra</h3>
+            <p>Lee unos versos con el título tapado y di de qué canción son. Cada fallo revela otro verso. En Beatles Buff, un solo verso.</p>
+            <div class="mode-pills"><span class="pill">∞ Sin tiempo</span><span class="pill">⏱ Con tiempo ×1,5</span></div>
+          </div>
+        </a>
         <div class="game-card game-soon era-cavern">
           <div class="game-icon" aria-hidden="true">${motif('guitar')}</div>
           <div><h3>Próximamente</h3><p>Nuevos juegos en camino: portadas, fotos, discos… "It's getting better all the time".</p></div>

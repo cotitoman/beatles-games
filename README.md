@@ -41,6 +41,17 @@ Página de minijuegos de los Beatles, hecha con HTML/CSS/JS (sin build) + **Supa
 - La Edge Function `lyrics` (`supabase/functions/lyrics`) pide la letra en el momento a [LRCLIB](https://lrclib.net), elige el fragmento y las palabras ocultas y solo guarda esas palabras en `lyrics_runs`. La página no almacena letras.
 - `answer_lyrics` corrige en el servidor (sin importar mayúsculas ni signos; se acepta un error de tipeo en palabras de 5+ letras).
 
+### Adivina por la letra
+| Modo | Versos al empezar | Canciones | Tiempo (modo con reloj) | Puntos |
+|---|---|---|---|---|
+| Fácil | 4 | grandes éxitos | 30 s | 10 |
+| Medio | 2 | éxitos y clásicos | 30 s | 25 |
+| Difícil | 1, lejos del estribillo | canciones de álbum | 25 s | 50 |
+| Beatles Buff | 1, lejos del estribillo | rarezas | 20 s | 100 |
+
+- El título se tapa con ▬▬▬ en la letra. 3 intentos: cada fallo revela un verso más y el acierto vale 100% / 60% / 30%. Con reloj ×1,5.
+- Misma Edge Function `lyrics` con `game: 'guess'`; la canción correcta y los versos de pista quedan en `lyrics_runs` (kind `guess`) y la RPC `guess_lyrics` corrige cada intento. El navegador no sabe la canción hasta que termina la ronda.
+
 ## Estructura
 
 ```

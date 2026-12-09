@@ -145,5 +145,12 @@ grant select (id, user_id, mode, duration_s, hits, points, started_at) on public
 --   (las crea la Edge Function "lyrics" con la service role; ver supabase/functions/lyrics/index.ts)
 -- answer_lyrics(run_id, answers text[]) -> { results[], solution[], correct, total, points, late, perfect }
 --   puntos por palabra: facil 3, medio 5, dificil 6, buff 8; +50% si todo correcto; ×1,5 con reloj (0 si llega tarde)
+-- ============ Adivina por la letra (migración "adivina_letra") ============
+-- lyrics_runs: + kind ('fill' | 'guess'), attempts, accept_ids (otras versiones de la misma canción)
+--   en rondas 'guess', answers = versos de pista que se revelan con cada fallo
+-- profiles: + points_lguess, hits_lguess
+-- guess_lyrics(run_id, song_id) -> { correct, done, points, attempts, late, next_line, song_id }
+--   song_id null = rendirse / tiempo agotado; 3 intentos; puntos facil 10, medio 25, dificil 50, buff 100
+--   × 1 / 0,6 / 0,3 según el intento; ×1,5 con reloj
 --
 -- answer_trivia(run_id, pos, choice) -> { correct, answer, fact, points, run_points, run_correct }

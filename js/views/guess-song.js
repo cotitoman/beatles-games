@@ -47,6 +47,11 @@ export async function renderGamePicker(app) {
         <span><strong>Completa la letra</strong> — rellena las palabras que faltan, con o sin reloj. En Beatles Buff, versos enteros de memoria.</span>
         <span class="btn small">Jugar →</span>
       </a>
+      <a class="ta-banner ly-banner lg-banner" href="#/jugar/adivina-letra">
+        <span class="ta-banner-clock" aria-hidden="true">❝</span>
+        <span><strong>Adivina por la letra</strong> — lee unos versos con el título tapado y adivina la canción, con o sin reloj.</span>
+        <span class="btn small">Jugar →</span>
+      </a>
       ${state.session ? '' : '<p class="notice">Puedes jugar sin cuenta, pero para sumar puntos y aparecer en el ranking tienes que <strong>entrar</strong>.</p>'}
     </section>`;
 }
