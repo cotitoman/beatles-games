@@ -31,7 +31,6 @@ export async function renderFriends(app) {
     const chats = s.chats.filter((c) => !(c.status === 'pending' && !c.mine));
     app.innerHTML = `
       <section class="friends">
-        <p class="kicker">Tu banda</p>
         <h1 class="title-pepper">Amigos</h1>
 
         <form class="fr-add panel" id="fr-add" autocomplete="off">

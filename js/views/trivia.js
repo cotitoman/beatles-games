@@ -22,7 +22,6 @@ export async function renderTrivia(app) {
     window.scrollTo(0, 0);
     app.innerHTML = `
       <section class="tv-setup">
-        <p class="kicker">Juego 3</p>
         <h1 class="title-pepper">Trivia Beatle</h1>
         <p class="lead">${TRIVIA.questions} preguntas con 4 alternativas. Tienes un tiempo límite para cada una, y cada respuesta correcta
           suma los puntos de su dificultad. Después de responder verás un dato curioso.</p>

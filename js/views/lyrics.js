@@ -17,7 +17,6 @@ export async function renderLyrics(app) {
     window.scrollTo(0, 0);
     app.innerHTML = `
       <section class="ly-setup">
-        <p class="kicker">Juego 4</p>
         <h1 class="title-pepper">Completa la letra</h1>
         <p class="lead">Aparece un fragmento de una canción con palabras ocultas. Escríbelas y suma puntos por cada acierto
           (+50% si completas todo). Cuanto más difícil, más letra tendrás que recordar.</p>

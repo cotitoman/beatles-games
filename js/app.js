@@ -10,6 +10,7 @@ import { renderTrivia } from './views/trivia.js';
 import { renderLyrics } from './views/lyrics.js';
 import { renderLyricsGuess } from './views/lyrics-guess.js';
 import { renderFriends, renderChat } from './views/friends.js';
+import { crossing } from './art.js';
 import { startSocialBadge, refreshSocialBadge } from './social-badge.js';
 
 const app = $('#app');
@@ -118,6 +119,7 @@ export function openAuth(mode = 'login') {
 }
 
 async function boot() {
+  $('#walkers').innerHTML = crossing();
   await initAuth();
   renderSession();
   onAuthChange(() => {

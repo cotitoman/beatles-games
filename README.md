@@ -61,7 +61,9 @@ Página de minijuegos de los Beatles, hecha con HTML/CSS/JS (sin build) + **Supa
 
 ```
 index.html            entrada (rutas con #/)
-css/styles.css        diseño por épocas (Cavern, Beatlemanía, estudio, psicodelia, Apple/Abbey Road)
+css/styles.css        diseño: blanco y negro de 1963-64 más un color por época
+js/art.js             ilustraciones SVG originales (escenario, bombo, fundas, paso de cebra)
+assets/fonts/         Bootle y su complemento en español
 js/config.js          URL/clave pública de Supabase y configuración de los modos
 js/views/*.js         páginas: inicio, juego, ranking, perfil, discografía
 data/catalog.json     211 canciones + 14 álbumes (generado desde la API de iTunes)
@@ -82,3 +84,8 @@ y abre http://localhost:5173
 3. Para que sume puntos, usa `record_win` (o crea una función SQL nueva) con un `game` distinto en la tabla `plays`.
 
 Audio y portadas: API pública de iTunes. Página de fans sin fines de lucro.
+
+## Fuentes
+- **Bootle** (Northern Fonts Ltd., 2001), distribuida como freeware en https://www.fontspace.com/bootle-font-f2373. `Bootle.ttf` va sin modificar.
+- **Bootle-ES.woff2**: tildes, ñ, ¿ ¡ y comillas que Bootle no trae, compuestos con sus letras por `scripts/build-bootle-es.py`.
+- **Jost** (Google Fonts) para textos largos. En Bootle, la `T` mayúscula es la T caída del logo y la `B` mayúscula es la B alta.

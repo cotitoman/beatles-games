@@ -8,7 +8,6 @@ export async function renderDiscography(app) {
   const cat = await loadCatalog();
   app.innerHTML = `
     <section>
-      <p class="kicker">1963 — 1970</p>
       <h1 class="title-pepper">Discografía</h1>
       <p class="lead">Los 13 álbumes de estudio y los singles reunidos en Past Masters. Toca una portada para ver sus canciones.</p>
       <div class="album-grid">

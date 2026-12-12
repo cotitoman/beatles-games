@@ -10,11 +10,11 @@ function statsBlock(p) {
     <div class="stat stat-total"><span>Total</span><strong>${p.points_total}</strong></div>
     ${Object.values(MODES).map((m) => `<div class="stat stat-${m.id}"><span>${m.name}</span><strong>${p['points_' + m.id]}</strong></div>`).join('')}
     <div class="stat stat-ta"><span>Contrarreloj</span><strong>${p.points_contrarreloj ?? 0}</strong></div>
-    <div class="stat stat-ta"><span>Mejor partida ⏱</span><strong>${p.best_contrarreloj ?? 0}</strong></div>
+    <div class="stat stat-ta"><span>Mejor contrarreloj</span><strong>${p.best_contrarreloj ?? 0}</strong></div>
     <div class="stat stat-tv"><span>Trivia</span><strong>${p.points_trivia ?? 0}</strong></div>
     <div class="stat stat-tv"><span>Mejor trivia</span><strong>${p.best_trivia ?? 0}</strong></div>
     <div class="stat stat-ly"><span>Letras</span><strong>${p.points_letras ?? 0}</strong></div>
-    <div class="stat stat-ly"><span>Mejor ronda ✎</span><strong>${p.best_letras ?? 0}</strong></div>
+    <div class="stat stat-ly"><span>Mejor ronda de letras</span><strong>${p.best_letras ?? 0}</strong></div>
     <div class="stat stat-ly"><span>Por la letra</span><strong>${p.points_lguess ?? 0}</strong></div>
     <div class="stat"><span>Aciertos</span><strong>${p.wins}</strong></div>
   </div>`;
@@ -107,7 +107,6 @@ export async function renderProfileEdit(app) {
 
   app.innerHTML = `
     <section class="profile-edit">
-      <p class="kicker">Mi perfil</p>
       <h1 class="title-pepper">Personaliza tu Beatle</h1>
       ${statsBlock(p)}
       <form id="profile-form" class="form panel">

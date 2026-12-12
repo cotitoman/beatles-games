@@ -21,7 +21,6 @@ export async function renderLyricsGuess(app) {
     window.scrollTo(0, 0);
     app.innerHTML = `
       <section class="ly-setup">
-        <p class="kicker">Juego 5</p>
         <h1 class="title-pepper">Adivina por la letra</h1>
         <p class="lead">Lee unos versos (el título está tapado con ▬▬▬) y escribe de qué canción son.
           Tienes ${ATTEMPTS} intentos: cada fallo revela un verso más, pero el acierto vale menos (100% · 60% · 30%).</p>

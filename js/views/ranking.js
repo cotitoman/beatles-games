@@ -6,18 +6,17 @@ import { runsTable } from './time-attack.js';
 const TABS = [
   { id: 'general', name: 'General', col: 'points_total', era: 'late' },
   ...Object.values(MODES).map((m) => ({ id: m.id, name: m.name, col: `points_${m.id}`, era: m.era })),
-  { id: 'contrarreloj', name: '⏱ Contrarreloj', col: 'points_contrarreloj', era: 'studio' },
-  { id: 'trivia', name: '? Trivia', col: 'points_trivia', era: 'beatlemania' },
-  { id: 'letras', name: '✎ Letras', col: 'points_letras', best: 'best_letras', era: 'psychedelic' },
-  { id: 'adivinaletra', name: '❝ Por la letra', col: 'points_lguess', era: 'late' },
+  { id: 'contrarreloj', name: 'Contrarreloj', col: 'points_contrarreloj', era: 'studio' },
+  { id: 'trivia', name: 'Trivia', col: 'points_trivia', era: 'beatlemania' },
+  { id: 'letras', name: 'Letras', col: 'points_letras', best: 'best_letras', era: 'psychedelic' },
+  { id: 'adivinaletra', name: 'Por la letra', col: 'points_lguess', era: 'late' },
 ];
 
 export async function renderRanking(app, tabId = 'general') {
   const tab = TABS.find((t) => t.id === tabId) || TABS[0];
   app.innerHTML = `
     <section class="ranking era-${tab.era}">
-      <p class="kicker">Clasificación</p>
-      <h1 class="title-pepper">Ranking ${tab.id === 'general' ? 'general' : '· ' + tab.name}</h1>
+      <h1 class="title-pepper">Ranking ${tab.id === 'general' ? 'general' : tab.name.toLowerCase()}</h1>
       <div class="tabs" role="tablist">
         ${TABS.map((t) => `<a role="tab" aria-selected="${t.id === tab.id}" class="tab ${t.id === tab.id ? 'on' : ''}" href="#/ranking/${t.id}">${t.name}</a>`).join('')}
       </div>

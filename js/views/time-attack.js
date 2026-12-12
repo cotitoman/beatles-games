@@ -23,7 +23,6 @@ export async function renderTimeAttack(app) {
     const best = state.profile?.best_contrarreloj || 0;
     app.innerHTML = `
       <section class="ta-setup">
-        <p class="kicker">Juego 2</p>
         <h1 class="title-pepper">Contrarreloj</h1>
         <p class="lead">Elige la dificultad y el tiempo total. Adivina todas las canciones que puedas antes de que el reloj llegue a cero:
           cada acierto suma los puntos de su dificultad. Puedes fallar sin límite o pasar a la siguiente.</p>

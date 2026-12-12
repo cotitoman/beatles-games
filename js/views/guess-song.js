@@ -4,6 +4,7 @@ import { loadBuffer, play, stop, unlock } from '../audio.js';
 import { state, recordWin, refreshProfile } from '../supabase.js';
 import { $, esc, toast } from '../ui.js';
 import { motif } from './eras.js';
+import { SLEEVES } from '../art.js';
 
 // Estado de la sesión de juego (se mantiene al cambiar de dificultad)
 const run = { streak: 0, best: 0, points: 0, played: new Set() };
@@ -19,7 +20,6 @@ function modeChips(active) {
 export async function renderGamePicker(app) {
   app.innerHTML = `
     <section class="picker">
-      <p class="kicker">Juego 1</p>
       <h1 class="title-pepper">Adivina la canción</h1>
       <p class="lead">Escucha un fragmento y escribe el nombre de la canción. Tienes ${MAX_ATTEMPTS} intentos por canción.
         Cada acierto suma puntos a tu cuenta según la dificultad.</p>
@@ -32,25 +32,26 @@ export async function renderGamePicker(app) {
             <span class="mode-points">+${m.points} pts por acierto</span>
           </a>`).join('')}
       </div>
+      <h2 class="section-title">Otros juegos</h2>
       <a class="ta-banner" href="#/jugar/contrarreloj">
-        <span class="ta-banner-clock" aria-hidden="true">⏱</span>
-        <span><strong>Contrarreloj</strong> — elige dificultad y tiempo total (1, 2 o 3 min) y adivina todas las canciones que puedas.</span>
-        <span class="btn small">Jugar →</span>
+        <span class="ta-banner-art">${SLEEVES.contrarreloj()}</span>
+        <span><strong>Contrarreloj</strong>Elige dificultad y tiempo total (1, 2 o 3 min) y adivina todas las canciones que puedas.</span>
+        <span class="btn small">Jugar</span>
       </a>
-      <a class="ta-banner tv-banner" href="#/jugar/trivia">
-        <span class="ta-banner-clock" aria-hidden="true">?</span>
-        <span><strong>Trivia Beatle</strong> — 10 preguntas con 4 alternativas, de lo básico a datos extremos para Beatles Buffs.</span>
-        <span class="btn small">Jugar →</span>
+      <a class="ta-banner" href="#/jugar/trivia">
+        <span class="ta-banner-art">${SLEEVES.trivia()}</span>
+        <span><strong>Trivia Beatle</strong>10 preguntas con 4 alternativas, de lo básico a datos extremos para Beatles Buffs.</span>
+        <span class="btn small">Jugar</span>
       </a>
-      <a class="ta-banner ly-banner" href="#/jugar/letras">
-        <span class="ta-banner-clock" aria-hidden="true">✎</span>
-        <span><strong>Completa la letra</strong> — rellena las palabras que faltan, con o sin reloj. En Beatles Buff, versos enteros de memoria.</span>
-        <span class="btn small">Jugar →</span>
+      <a class="ta-banner" href="#/jugar/letras">
+        <span class="ta-banner-art">${SLEEVES.completa()}</span>
+        <span><strong>Completa la letra</strong>Rellena las palabras que faltan, con o sin reloj. En Beatles Buff, versos enteros de memoria.</span>
+        <span class="btn small">Jugar</span>
       </a>
-      <a class="ta-banner ly-banner lg-banner" href="#/jugar/adivina-letra">
-        <span class="ta-banner-clock" aria-hidden="true">❝</span>
-        <span><strong>Adivina por la letra</strong> — lee unos versos con el título tapado y adivina la canción, con o sin reloj.</span>
-        <span class="btn small">Jugar →</span>
+      <a class="ta-banner" href="#/jugar/adivina-letra">
+        <span class="ta-banner-art">${SLEEVES.porletra()}</span>
+        <span><strong>Adivina por la letra</strong>Lee unos versos con el título tapado y adivina la canción, con o sin reloj.</span>
+        <span class="btn small">Jugar</span>
       </a>
       ${state.session ? '' : '<p class="notice">Puedes jugar sin cuenta, pero para sumar puntos y aparecer en el ranking tienes que <strong>entrar</strong>.</p>'}
     </section>`;
